@@ -141,5 +141,4 @@ python3 -m http.server 8000     # dann http://localhost:8000
 
 - Prognosen, Wahrscheinlichkeiten und Bewertungen stammen aus dem Deep-Research-Bericht. Die Wahrscheinlichkeiten sind qualitative Einschätzungen.
 - Der Faktencheck (`data/research/factcheck_*.json`) hat 15 Aussagen bestätigt, 9 teilweise bestätigt und 2 nicht gefunden; keine wurde widerlegt. Die Prüfnotizen sind englisch.
-- Aktualisierung: Zwei Videos von Everlast AI (Leonard Schmedding) ersetzen DE-6M-09 und DE-1M-02 im Katalog sowie T14 in der Top-25-Liste; Details in `REPORT.md` (Abschnitt 7.3).
 - Die Kontext-Zeitreihen kennzeichnen Prognosen und Guidance; Lücken wurden bewusst nicht aufgefüllt.
