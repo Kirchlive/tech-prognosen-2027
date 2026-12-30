@@ -102,7 +102,7 @@ Alle 130 Videos sind als `data/catalog.tsv` erfasst. Neu auf der Website: ein Ka
 
 **Prompt** (mit dem Gemini-Verlauf als Anhang)
 
-> Kannst du in der README der Repos den genauen Promptweg angeben den ich verwendet habe. Mit allen Prompts die ich Gemini über die Website gemini.google.com mit dem Modell Neon High gegeben habe, sowie den Prompts die ich dir zur Erstellung der Repo gegeben habe, jeweils mit einer knappen Zusammenfassung der Antwort. Bitte simpel und übersichtlich in der README darstellen und pushen.
+> Kannst du in der README der Repo den genauen Promptweg angeben den ich verwendet habe. Mit allen Prompts für Gemini über die Website gemini.google.com mit dem Modell Neon High, sowie den Prompts die ich dir zur Erstellung der Repo gegeben habe, jeweils mit einer knappen Zusammenfassung der Antwort. Bitte simpel und übersichtlich in der README darstellen und pushen.
 
 **Antwort**
 
