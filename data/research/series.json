@@ -1,0 +1,550 @@
+{
+ "series": [
+  {
+   "key": "metr_horizon",
+   "name_de": "METR 50%-Zeithorizont von Frontier-Modellen",
+   "unit": "minutes",
+   "points": [
+    {
+     "x": "2019-02-14",
+     "y": 0.05,
+     "label": "GPT-2",
+     "ci_low": 0.0,
+     "ci_high": 0.1
+    },
+    {
+     "x": "2020-05-28",
+     "y": 0.14,
+     "label": "GPT-3 (davinci-002)",
+     "ci_low": 0.1,
+     "ci_high": 0.2
+    },
+    {
+     "x": "2022-03-15",
+     "y": 0.6,
+     "label": "GPT-3.5 Turbo Instruct",
+     "ci_low": 0.3,
+     "ci_high": 1.1
+    },
+    {
+     "x": "2023-03-14",
+     "y": 3.99,
+     "label": "GPT-4",
+     "ci_low": 1.9,
+     "ci_high": 8.0
+    },
+    {
+     "x": "2023-11-06",
+     "y": 4.04,
+     "label": "GPT-4 Turbo (1106)",
+     "ci_low": 1.9,
+     "ci_high": 8.4
+    },
+    {
+     "x": "2024-05-13",
+     "y": 6.99,
+     "label": "GPT-4o",
+     "ci_low": 4.0,
+     "ci_high": 12.9
+    },
+    {
+     "x": "2024-06-20",
+     "y": 11.4,
+     "label": "Claude 3.5 Sonnet",
+     "ci_low": 5.5,
+     "ci_high": 22.4
+    },
+    {
+     "x": "2024-09-12",
+     "y": 20.33,
+     "label": "o1-preview",
+     "ci_low": 11.7,
+     "ci_high": 33.4
+    },
+    {
+     "x": "2024-10-22",
+     "y": 20.52,
+     "label": "Claude 3.5 Sonnet (new)",
+     "ci_low": 10.1,
+     "ci_high": 40.8
+    },
+    {
+     "x": "2024-12-05",
+     "y": 38.83,
+     "label": "o1",
+     "ci_low": 21.2,
+     "ci_high": 65.0
+    },
+    {
+     "x": "2025-02-24",
+     "y": 60.39,
+     "label": "Claude 3.7 Sonnet",
+     "ci_low": 33.0,
+     "ci_high": 104.2
+    },
+    {
+     "x": "2025-04-16",
+     "y": 119.73,
+     "label": "o3",
+     "ci_low": 74.6,
+     "ci_high": 190.9
+    },
+    {
+     "x": "2025-08-07",
+     "y": 203.01,
+     "label": "GPT-5",
+     "ci_low": 112.6,
+     "ci_high": 405.6
+    },
+    {
+     "x": "2025-11-18",
+     "y": 224.33,
+     "label": "Gemini 3 Pro",
+     "ci_low": 139.6,
+     "ci_high": 379.2
+    },
+    {
+     "x": "2025-11-24",
+     "y": 292.99,
+     "label": "Claude Opus 4.5",
+     "ci_low": 161.7,
+     "ci_high": 623.7
+    },
+    {
+     "x": "2025-12-11",
+     "y": 352.25,
+     "label": "GPT-5.2",
+     "ci_low": 198.1,
+     "ci_high": 815.2
+    },
+    {
+     "x": "2026-02-05",
+     "y": 718.81,
+     "label": "Claude Opus 4.6",
+     "ci_low": 316.7,
+     "ci_high": 3633.8
+    },
+    {
+     "x": "2026-04-07",
+     "y": 1044.78,
+     "label": "Claude Mythos Preview (early)",
+     "ci_low": 508.9,
+     "ci_high": 3304.3
+    }
+   ],
+   "sources": [
+    {
+     "title": "METR – Measuring AI Ability to Complete Long Tasks / Time Horizons (TH1.1 data file benchmark_results_1_1.yaml)",
+     "url": "https://metr.org/time-horizons/",
+     "date": "2026-09-08 (page last updated); data file https://metr.org/assets/benchmark_results_1_1.yaml"
+    }
+   ],
+   "note_en": "Only models METR flags is_sota=true (frontier at release). x = model release date, y = p50 horizon estimate in minutes (TH1.1 suite), with 95% CI. Latest evaluated SOTA in the file: Claude Mythos Preview (early, 2026-04-07) at ~1045 min (~17.4 h) — above METR's stated 16 h reliability limit, CI very wide. METR doubling time ~129 days (2023 on). Non-SOTA models also measured: GPT-5.3-Codex 350 min, Gemini 3.1 Pro 384 min, GPT-5.4 342 min. No newer models found in the file as of the page date."
+  },
+  {
+   "key": "hyperscaler_capex",
+   "name_de": "Capex von Microsoft, Alphabet, Amazon und Meta (kombiniert, Kalenderjahr)",
+   "unit": "USD bn",
+   "points": [
+    {
+     "x": 2020,
+     "y": 95.2,
+     "label": "Ist"
+    },
+    {
+     "x": 2021,
+     "y": 127.6,
+     "label": "Ist"
+    },
+    {
+     "x": 2022,
+     "y": 151.1,
+     "label": "Ist"
+    },
+    {
+     "x": 2023,
+     "y": 147.2,
+     "label": "Ist"
+    },
+    {
+     "x": 2024,
+     "y": 228.3,
+     "label": "Ist"
+    },
+    {
+     "x": 2025,
+     "y": 376.1,
+     "label": "Ist"
+    },
+    {
+     "x": 2026,
+     "y": 740,
+     "label": "Guidance (oberes Ende, nach Q3 2026); Ist Q1–Q3: 496.7"
+    }
+   ],
+   "sources": [
+    {
+     "title": "DataHub – Big Tech Capex (SEC 10-K/10-Q cash paid for property and equipment)",
+     "url": "https://datahub.io/core/bigtech-capex",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Mobile World Live – AI spending spree closes in on $1 trillion (Q3 2026 guidance round-up)",
+     "url": "https://www.mobileworldlive.com/ai-cloud/ai-spending-spree-closes-in-on-1-trillion/",
+     "date": "2026-11 (approx.)"
+    },
+    {
+     "title": "Tom's Hardware – Big Tech's AI spending plans reach $725 billion (Q1 2026 guidance)",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/big-techs-ai-spending-plans-reach-725-billion",
+     "date": "2026-05 (approx.)"
+    }
+   ],
+   "note_en": "2020–2025 actuals = cash purchases of PP&E from SEC filings, calendar years (Microsoft quarters mapped to calendar), excluding finance leases (true investment higher). 2026 = guidance, not actual: after Q3 2026 the upper ends sum to ~$740bn (reported range $720–740bn; Amazon ~$220bn, Alphabet $195–205bn, Meta $135–145bn, Microsoft ~$170bn); Q1–Q3 2026 actual cash capex $496.7bn. Guidance figures differ in scope (e.g. some include finance leases). No combined 2027 figure found; Amazon said it will spend meaningfully more in 2027."
+  },
+  {
+   "key": "dram_contract_qoq",
+   "name_de": "Konventionelle DRAM-Vertragspreise, Veränderung ggü. Vorquartal (TrendForce)",
+   "unit": "% QoQ (range midpoint)",
+   "points": [
+    {
+     "x": "2025-Q4",
+     "y": 47.5,
+     "label": "Ist: +45–50 %"
+    },
+    {
+     "x": "2026-Q1",
+     "y": 95.5,
+     "label": "Ist: +93–98 %"
+    },
+    {
+     "x": "2026-Q2",
+     "y": 60.5,
+     "label": "Prognose: +58–63 %"
+    },
+    {
+     "x": "2026-Q3",
+     "y": 15.5,
+     "label": "Prognose: +13–18 %"
+    },
+    {
+     "x": "2026-Q4",
+     "y": 12.5,
+     "label": "Prognose: +10–15 % (inkl. HBM +15–20 %)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TrendForce – DRAM contract prices 4Q25 actual / 1Q26 outlook",
+     "url": "https://www.trendforce.com/presscenter/news/20260226-12937.html",
+     "date": "2026-02-26"
+    },
+    {
+     "title": "TrendForce – Rapid Contract Price Surge Drives 1Q26 DRAM Industry Up 81% QoQ",
+     "url": "https://www.trendforce.com/presscenter/news/20260601-13070.html",
+     "date": "2026-06-01"
+    },
+    {
+     "title": "TrendForce – 3Q26 price forecast (13–18% QoQ)",
+     "url": "https://www.trendforce.com/presscenter/news/20260703-13134.html",
+     "date": "2026-07-03"
+    },
+    {
+     "title": "TrendForce – AI Server Demand Sustains Memory Contract Price Increases in 4Q26",
+     "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+     "date": "2026-09-30"
+    }
+   ],
+   "note_en": "QoQ percentage change, not a price level; y = midpoint of TrendForce range. 4Q25 and 1Q26 are reported actuals; 2Q26–4Q26 are TrendForce forecasts (no published actual % found; 3Q26 actual described only qualitatively as rising). Earlier TrendForce forecasts were repeatedly revised upward (4Q25 forecast was 8–13%, then 18–23%, actual 45–50%; 1Q26 forecast 55–60% -> 90–95%). Compounded, prices rose roughly 4–5x from 3Q25 to 4Q26 — derived, not a TrendForce figure. 2024–3Q25 quarterly % not found reliably (1Q25 described as a decline). No DDR5 spot series found."
+  },
+  {
+   "key": "dram_industry_revenue",
+   "name_de": "Weltweiter DRAM-Branchenumsatz pro Quartal (TrendForce)",
+   "unit": "USD bn",
+   "points": [
+    {
+     "x": "2026-Q1",
+     "y": 97,
+     "label": "+81 % QoQ"
+    },
+    {
+     "x": "2026-Q2",
+     "y": 154.7,
+     "label": "abgeleitet (192,6/1,245)"
+    },
+    {
+     "x": "2026-Q3",
+     "y": 192.6,
+     "label": "+24,5 % QoQ"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TrendForce – Rapid Contract Price Surge Drives 1Q26 DRAM Industry Up 81% QoQ",
+     "url": "https://www.trendforce.com/presscenter/news/20260601-13070.html",
+     "date": "2026-06-01"
+    },
+    {
+     "title": "I-Connect007 / TrendForce – Global DRAM Revenue Jumps 24.5% in 3Q26 on Strong North American CSP Demand",
+     "url": "https://iconnect007.com/article/152576/global-dram-revenue-jumps-245-in-3q26-on-strong-north-american-csp-demand/152573/ein",
+     "date": "2026-12-01"
+    }
+   ],
+   "note_en": "2Q26 value is back-calculated from the 3Q26 figure and its 24.5% QoQ growth, not published directly. Includes HBM."
+  },
+  {
+   "key": "hbm_market",
+   "name_de": "HBM-Marktgröße (Micron-Schätzungen)",
+   "unit": "USD bn",
+   "points": [
+    {
+     "x": 2024,
+     "y": 16,
+     "label": "ca. 16 (zitiert als Micron-Basis)"
+    },
+    {
+     "x": 2025,
+     "y": 35,
+     "label": "ca. 35 (Micron-Schätzung)"
+    },
+    {
+     "x": 2027,
+     "y": 100,
+     "label": ">100 (Micron-CFO, Prognose)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Next Platform – HBM supply curve gets steeper but still can't meet demand",
+     "url": "https://www.nextplatform.com/store/2025/12/19/hbm-supply-curve-gets-steeper-but-still-cant-meet-demand/1688527",
+     "date": "2025-12-19"
+    },
+    {
+     "title": "The Next Web – Micron Q3 FY2026 earnings (HBM TAM ~$35bn 2025 -> ~$100bn by 2028, ~40% CAGR)",
+     "url": "https://thenextweb.com/news/micron-q3-fy2026-earnings-revenue-hbm-ai-memory",
+     "date": "2026-06-24"
+    },
+    {
+     "title": "Motley Fool – Where Will Micron Technology Stock Be in 3 Years? ($16bn 2024 base)",
+     "url": "https://www.fool.com/investing/2026/02/28/where-will-micron-technology-stock-be-in-3-years",
+     "date": "2026-02-28"
+    },
+    {
+     "title": "CryptoBriefing – Micron expects HBM market to triple to nearly $200 billion in 2027 (headline only, body not verified)",
+     "url": "https://cryptobriefing.com/micron-hbm-market-triple-200-billion-2027/",
+     "date": "2026-12 (approx.)"
+    }
+   ],
+   "note_en": "Weak series: vendor (Micron) TAM estimates, repeatedly revised upward ($100bn target moved from 2030 to 2028, then CFO said >$100bn in 2027, remark undated); a Dec-2026 headline claims ~$200bn for 2027 but could not be verified. No 2026 figure found. Third-party market-research figures (e.g. $35bn 2025 / $50.5bn 2026) diverge widely and were not used. Treat as indicative only."
+  },
+  {
+   "key": "micron_revenue",
+   "name_de": "Micron Quartalsumsatz",
+   "unit": "USD bn",
+   "points": [
+    {
+     "x": "FQ4-24 (Aug 2024)",
+     "y": 7.75,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ3-25 (May 2025)",
+     "y": 9.3,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ4-25 (Aug 2025)",
+     "y": 11.32,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ1-26 (Nov 2025)",
+     "y": 13.643,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ2-26 (Feb 2026)",
+     "y": 23.86,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ3-26 (May 2026)",
+     "y": 41.46,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ4-26 (Sep 2026)",
+     "y": 54.229,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ1-27 (Dec 2026)",
+     "y": 63.613,
+     "label": "Ist"
+    },
+    {
+     "x": "FQ2-27 (Mar 2027)",
+     "y": 68.0,
+     "label": "Guidance ±1,5"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Micron – Reports Record Results for the First Quarter of Fiscal 2027",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Micron – Reports Record Results for the Third Quarter of Fiscal 2026 (via Barchart/GlobeNewswire)",
+     "url": "https://www.barchart.com/story/news/2634033/micron-technology-inc-reports-record-results-for-the-third-quarter-of-fiscal-2026",
+     "date": "2026-06-24"
+    },
+    {
+     "title": "Micron Form 8-K – Results for Q4 and full year fiscal 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000024/a2025q4ex991-pressrelease.htm",
+     "date": "2025-09-23"
+    }
+   ],
+   "note_en": "Fiscal quarters (FY ends late Aug/early Sep), x labels give approximate quarter-end month. FQ1-25 and FQ2-25 omitted (not confirmed in a source during this research; FY25 total $37.38bn). FQ2-27 is guidance ($68.0bn ±1.5bn), not actual. Note the gap: FQ4-24 then FQ3-25 (two quarters missing)."
+  },
+  {
+   "key": "humanoid_shipments",
+   "name_de": "Humanoide Roboter: weltweite Auslieferungen/Produktion",
+   "unit": "units",
+   "points": [
+    {
+     "x": 2024,
+     "y": 2000,
+     "label": "<2.000 (Interact Analysis, Produktion)"
+    },
+    {
+     "x": 2025,
+     "y": 13318,
+     "label": "13.318 (Omdia, Auslieferungen); IDC ~18.000; Interact >20.000 Produktion; IFR ~7.000 professionell"
+    },
+    {
+     "x": 2026,
+     "y": 50000,
+     "label": "Prognose >50.000 (Counterpoint); SAG ~60.000; BofA 90.000; H1 2026 Ist: >22.000 (Counterpoint)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Interact Analysis via Automation.com – Humanoid robot production surged tenfold in 2025",
+     "url": "https://www.automation.com/article/humanoid-robot-production-surged-tenfold-2025-commercial-deployments-remain-limited",
+     "date": "2026 (approx. Q1)"
+    },
+    {
+     "title": "TechNode – China's AgiBot leads global humanoid robot shipments in 2025, Omdia says",
+     "url": "https://technode.com/2026/01/09/chinas-agibot-leads-global-humanoid-robot-shipments-in-2025-omdia-says/",
+     "date": "2026-01-09"
+    },
+    {
+     "title": "Jiemian – IDC sees global humanoid robot shipments at about 18,000 units in 2025",
+     "url": "https://en.jiemian.com/article/13925066.html",
+     "date": "2026"
+    },
+    {
+     "title": "The Standard (HK) – Global humanoid robot shipments surge 300pc in H1 led by Agibot (Counterpoint)",
+     "url": "https://www.thestandard.com.hk/innovation/article/340494/Global-humanoid-robot-shipments-surge-300pc-in-H1-led-by-Agibot",
+     "date": "2026 (H2)"
+    },
+    {
+     "title": "TechRepublic – IFR counts 7,000 humanoid robot sales",
+     "url": "https://www.techrepublic.com/article/news-humanoid-robot-sales-7000-workplace-pilots/",
+     "date": "2026"
+    }
+   ],
+   "note_en": "Sources are not comparable: production vs shipments vs sales, with/without research, consumer and entertainment units. 2024 point is an upper bound (\"fewer than 2,000\"). 2025 estimates range 7,000 (IFR, professional only) to >20,000 (Interact, production); Omdia chosen as the mid shipments estimate. 2026 is a forecast. China-based vendors hold ~90%+ share. 2023 value not found."
+  },
+  {
+   "key": "smartphone_shipments",
+   "name_de": "Weltweite Smartphone-Auslieferungen (IDC)",
+   "unit": "million units",
+   "points": [
+    {
+     "x": 2023,
+     "y": 1165,
+     "label": "ca. 1,17 Mrd. (abgeleitet aus 2024 und +6,4 %)"
+    },
+    {
+     "x": 2024,
+     "y": 1240,
+     "label": "Ist (vorläufig), +6,4 %"
+    },
+    {
+     "x": 2025,
+     "y": 1270,
+     "label": "Ist"
+    },
+    {
+     "x": 2026,
+     "y": 1090,
+     "label": "Prognose −14,0 %"
+    },
+    {
+     "x": 2027,
+     "y": 953,
+     "label": "Prognose −12,6 % (tiefster Wert seit 2012)"
+    },
+    {
+     "x": 2028,
+     "y": 982,
+     "label": "Prognose +3,1 %"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IDC – Smartphones and PCs Forecast to Drop by Double Digits in 2027",
+     "url": "https://idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Fonearena / IDC – Global smartphone shipments increase 6.4% YoY in 2024",
+     "url": "https://www.fonearena.com/blog/444248/global-smartphone-shipments-increase-6-4-yoy-in-2024-idc.html",
+     "date": "2025-01"
+    }
+   ],
+   "note_en": "2023 is derived (1.24bn / 1.064), not quoted. 2025 given as 1.26bn in IDC Jan-2026 release and 1.27bn in the Dec-2026 release (revised). 2026–2028 are IDC forecasts (Nov-2026 tracker); IDC forecasts swung strongly during 2026 (Feb: -12.9%, May: -13.9%, Aug: -16.7%, Dec: -14.0%). Driver: memory price surge, IDC assumes memory supply constrained through 2027. 2022 not found."
+  },
+  {
+   "key": "pc_shipments",
+   "name_de": "Weltweite PC-Auslieferungen (IDC, traditionelle PCs)",
+   "unit": "million units",
+   "points": [
+    {
+     "x": 2024,
+     "y": 263.4,
+     "label": "abgeleitet (284,7/1,081)"
+    },
+    {
+     "x": 2025,
+     "y": 284.7,
+     "label": "Ist, +8,1 % (Windows-10-Ende, Vorzieheffekte)"
+    },
+    {
+     "x": 2026,
+     "y": 255,
+     "label": "Prognose −13,9 %"
+    },
+    {
+     "x": 2027,
+     "y": 227,
+     "label": "Prognose −11,2 % (tiefster Wert seit 2005)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thurrott / IDC – PC sales rose 8.1 percent in 2025, 9.6 percent in Q4",
+     "url": "https://www.thurrott.com/mobile/331635/idc-pc-sales-rose-8-1-percent-in-2025-9-6-percent-in-q4",
+     "date": "2026-01-13"
+    },
+    {
+     "title": "IDC – Smartphones and PCs Forecast to Drop by Double Digits in 2027",
+     "url": "https://idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027",
+     "date": "2026-12-02"
+    }
+   ],
+   "note_en": "2024 is derived from the 2025 total and growth rate. Definition mismatch: the Dec-2026 forecast (255m, -13.9%) implies a 2025 base of ~296m, higher than the Jan-2026 preliminary 284.7m — IDC likely revised 2025 or changed scope (desktops, notebooks, workstations). Omdia reported 279.5m for 2025. 2026/2027 are forecasts. 2022–2023 IDC figures not confirmed in this research."
+  }
+ ]
+}

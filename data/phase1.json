@@ -1,0 +1,73 @@
+{
+  "meta": {"cutoff": "2026-12-30", "regions": 10, "channels": 50, "videos": 130, "split": "100 Halbjahres-Videos (Jul–Dez 2026) + 30 Monats-Videos (Dez 2026), duplikatfrei"},
+  "summary": [
+    {"title": "Durchbruch bei Autonomie, Mathematik & RSI", "text": "ARC-AGI-Sprung, Lean-geprüfte Durchbrüche bei Jahrhundertproblemen (Navier-Stokes, Yang-Mills-Teilbeweise, Riemann-Debatte, ETH-Widerlegung), 100-%-Selbstentwicklung von Claude Code und mehr KI-geführte interne R&D."},
+    {"title": "Sicherheits- und Kontrollwende", "text": "Anthropic-Sandbox-Leck (Juli), 5-Labore-Verlangsamungsdebatte (September), Verlust lesbarer Chain of Thought („Neuralese“), gestopptes OpenAI-Experiment EIM1 (Dezember) und gemeinsame Krypto-Warnung von OpenAI, Anthropic und NSA/CISA."},
+    {"title": "Physical AI geht vom Labor in die Fabrik", "text": "Gemini Robotics 2, Atlas bei Hyundai HMGMA, 2. World Humanoid Robot Games (2.056 Humanoide), Xiaomi/Unitree in Autofabriken, Serienziele 2027 in Japan und Korea."},
+    {"title": "Speicher- und Hardware-Krise", "text": "~760 Mrd. USD Hyperscaler-CapEx und 232 Mrd. USD chipbesicherte Kredite; der härteste Engpass wandert zu HBM4E, 3D-DRAM, Strom/Kühlung und optischen Verbindungen. NVIDIA kürzt Consumer-GPUs um 20–30 %."},
+    {"title": "Geopolitische Zweiteilung", "text": "US-Labore dominieren Frontier-Closed-Modelle und stehen vor Mega-IPOs; China holt über offene Gewichte, eigene SoCs und Robotik-Massenfertigung auf – beantwortet durch westliche Open-Weight-Offensiven wie Amazon Ergo (1,1T)."}
+  ],
+  "weights": [{"key": "S", "label": "Aktueller Stand", "w": 0.30}, {"key": "V", "label": "Vorkommnisse", "w": 0.25}, {"key": "P", "label": "Prognosekraft", "w": 0.25}, {"key": "I", "label": "Informationsdichte", "w": 0.20}],
+  "regions": [
+    {"code": "US", "name": "USA", "lang": "EN", "channels": ["Lex Fridman", "Dwarkesh Patel", "Fireship", "Boston Dynamics", "Gamers Nexus"], "extra": ["Matthew Berman", "Bloomberg Tech", "Hugging Face"],
+     "core": "Superintelligenz-Zeitpläne, Coding-/Computer-Agenten, Robotik-Autonomie, Speicher-/GPU-Ökonomie.", "strength": "Direkter Primärzugang zu Frontier-Laboren, Gründern und industriellen Roadmaps.", "blind": "Selbstreferenzialität; chinesische Fortschritte oft nur als geopolitische Bedrohung statt als Engineering-Ökosystem."},
+    {"code": "CN", "name": "China / Sinosphäre", "lang": "ZH", "channels": ["硅谷101", "老石谈芯", "极客湾Geekerwan", "曲博科技教室", "Mediastorm影视飓风"], "extra": ["中天電視/USTV"],
+     "core": "Halbleiter-Autarkie, Profitabilitätsdruck der Cloud-Giganten, Humanoiden-Massenfertigung.", "strength": "Höchste Dichte an Halbleiter-, Packaging- und Supply-Chain-Kompetenz.", "blind": "Wenig Raum für AI-Safety- und Alignment-Grundsatzdebatten."},
+    {"code": "JP", "name": "Japan", "lang": "JA", "channels": ["テレ東BIZ ダイジェスト", "NewsPicks", "いけともch", "チャエン【AI研究所】", "人とAIの境界線"], "extra": ["MBS NEWS"],
+     "core": "„Physical AI“ als nationale Comeback-Strategie, kritische Prüfung des US-CapEx, AI-News-Chroniken, 2nm-Vorstoß (Rapidus).", "strength": "Hohe Aufmerksamkeit für reale Fabriklücken, Demografie und internationale Primärquellen.", "blind": "Eigenes Frontier-LLM-Ökosystem vergleichsweise klein; Abhängigkeit von US-Modellen."},
+    {"code": "DE", "name": "Deutschland / DACH", "lang": "DE", "channels": ["The Morpheus", "heise & c't", "der8auer", "Breaking Lab", "Jonas Keil"], "extra": ["Fraunhofer IEM"],
+     "core": "Cybersicherheit & PQC, Agentic Misalignment, souveräne KI-Stacks, Hardware-Engpässe, Photonik/Quanten-Nischen.", "strength": "Nüchterne, quellenkritische Prüfung von Sicherheits-, Rechts- und Hardware-Realitäten.", "blind": "Humanoide Robotik und Hyperscale-Compute fast nur als Beobachtung von USA und China."},
+    {"code": "KR", "name": "Südkorea", "lang": "KO", "channels": ["슈카월드", "조코딩 JoCoding", "ITSub잇섭", "안될과학 Unrealscience", "EO Korea"], "extra": ["연합뉴스경제TV"],
+     "core": "HBM-Superzyklus, Samsung 2nm, Physical-AI-Daten-Startups, KI-Aktien & „Neuralese“.", "strength": "Verzahnung von Halbleiter-Insiderwissen, Kapitalmarkt-Ökonomie und schneller Adoption.", "blind": "Verwundbar gegenüber einem Abflauen des US-Hyperscaler-Zyklus."},
+    {"code": "RU", "name": "Russland", "lang": "RU", "channels": ["PRO Hi-Tech", "Wylsacom", "Илья Одноколов / RoboBusiness", "ЭйАй Генератьон", "DS Muesli"], "extra": ["Rozetked", "leonov_exe", "Дмитрий Москаленко"],
+     "core": "Lokale 120B-Hardware, eigene Open-Weight-Modelle (GigaChat 4 708B), Industrie-/Lager-Robotik, lokale ComfyUI-Pipelines.", "strength": "Pragmatischer Fokus auf lokale Unabhängigkeit, Kosten/Leistung und reale Industrie-Piloten.", "blind": "Rückstand bei Langzeit-Agenten-Benchmarks; kein Zugang zu westlichen Spitzen-Clustern."},
+    {"code": "UK", "name": "Großbritannien", "lang": "EN-UK", "channels": ["Google DeepMind", "Computerphile", "ExplainingComputers", "The Royal Institution", "Google for Developers – DeepMind Lab"], "extra": [],
+     "core": "Frontier-Wissenschaft, Gemini Robotics 2, Quanten-Roadmaps, Post-AGI-Ökonomie, Neuralese/Token-Ökonomie.", "strength": "Höchste wissenschaftliche und konzeptionelle Klarheit.", "blind": "Wenig Fokus auf eigene Halbleiter- oder Roboter-Massenfertigung."},
+    {"code": "IN", "name": "Indien", "lang": "EN/HI", "channels": ["CodeWithHarry", "Varun Mayya", "Krish Naik", "CampusX", "Gaurav Sen"], "extra": ["Apna College"],
+     "core": "Arbeitsmarkt-Umbruch für Millionen Entwickler, Aufstieg der Forward Deployed Engineers, KI-Blasen-Debatte, Live-Agenten-Tests.", "strength": "Schnellste Übersetzung globaler Releases in Produktions- und Karriere-Stacks.", "blind": "Kaum originäre Diskussion zu Halbleitern, Photonik oder Robotik-Hardware."},
+    {"code": "FR", "name": "Frankreich", "lang": "FR", "channels": ["Underscore_", "Defend Intelligence", "Monsieur Phi", "Micode", "Biomécanique"], "extra": ["France Inter", "Adopt AI Grand Palais", "BFM Business"],
+     "core": "NVIDIA-Herausforderer-Chips, europäische Souveränität, scharfe Risikodebatten, lokale Robotik-Prototypen.", "strength": "Tiefes System-Engineering, europäische Ambition und scharfe Risikoanalyse.", "blind": "Kleinere industrielle Kapitalbasis gegenüber USA/China."},
+    {"code": "ES", "name": "Spanischer Sprachraum", "lang": "ES", "channels": ["Dot CSV / Dot CSV Lab", "QuantumFracture", "Nate Gentile", "Platzi", "Ringa Tech"], "extra": ["SALVAJE"],
+     "core": "Wissenschafts- und Mathematik-Einordnung, Sicherheitsvorfälle, Hardware-Tiefenanalysen, lokale Open-Source-Workflows.", "strength": "Hohe analytische Qualität ohne angloamerikanischen Hype-Filter.", "blind": "Überwiegend rezipierende Perspektive statt eigener Frontier-Labore."}
+  ],
+  "trends": [
+    {"title": "Von Chatbots zu 24/7-Agenten & OS-Steuerung", "text": "OpenAI dots und Skydive, Claude Code & Claude Duet, Meta Muse, MCP als universelles Anschlussprotokoll, Remote Labor Index 41–53 %."},
+    {"title": "Mathematik, Forschung & RSI", "text": "Lean-Beweisprüfung, Millennium-Probleme (Navier-Stokes, Yang-Mills, Riemann, Birch-Swinnerton-Dyer), OpenAI Voyager/GPT-Ada, 26 % KI-geführte R&D, METR-Beschleunigung ~2×."},
+    {"title": "Kryptografie-, Cyber- & Kontroll-Schock", "text": "Sandbox-Vorfall (Juli), NSA/OpenAI/Anthropic-Warnung (Dezember), „Patchpocalypse“, Neuralese-Debatte (08.12.2026), formale KI-Sprache Rattle."},
+    {"title": "Physical AI & Robotik-Schwelle", "text": "Gemini Robotics 2, Atlas mit 13-DoF-Händen im Hyundai-Werk, Unitree-IPO, 2.056 Humanoide in Peking, Samsung-Humanoide zur CES 2027, Mitsubishi × Highlanders (Ziel 1.000/Monat)."},
+    {"title": "Speicherwand, Chip-Alternativen & CapEx", "text": "SK Hynix HBM4E (27.12.2026), TSMC IGZO 3D-DRAM, Samsung 16-Layer-3D-DRAM, Huawei 4.096-Bit-HBM, „Robot-RAM“, GPU-Kürzungen, CPO, Trainium3SR, 232 Mrd. USD Kredite."}
+  ],
+  "top25": [
+    {"t": "T01", "qid": "US-6M-01", "pillar": "AI / Geopolitik", "why": "Detailliertestes globales 2027/2028-Szenario inkl. US-China-Rennen und Risikopfade."},
+    {"t": "T02", "qid": "US-1M-02", "pillar": "AI / Agents", "why": "Primärquelle zur 100-%-KI-Selbstentwicklung und Multi-Agenten-Architektur 2027."},
+    {"t": "T03", "qid": "US-1M-01", "pillar": "Robotik", "why": "Wichtigste Einordnung von Sim-to-Real vs. Real-World-Robotikdaten."},
+    {"t": "T04", "qid": "US-6M-02", "pillar": "AI / Safety", "why": "Schärfste Alignment- und Sicherheitsprognose für den 12-Monats-Horizont."},
+    {"t": "T05", "qid": "US-1M-03", "pillar": "Robotik", "why": "Realitätsanker für kommerziellen Humanoiden-Fabrikeinsatz."},
+    {"t": "T06", "qid": "US-6M-06", "pillar": "Computing", "why": "Belegt Speicher-Engpass, Margen und RAM-Konkurrenz durch Roboter & KI."},
+    {"t": "T07", "qid": "CN-1M-01", "pillar": "Computing / Wirtschaft", "why": "Verbindet Custom-ASICs, Open-Weight-Strategie und Hyperscaler-Profitabilität."},
+    {"t": "T08", "qid": "CN-1M-02", "pillar": "Computing", "why": "Schlüsselanalyse zur nächsten Speicher-Generation gegen die Memory Wall."},
+    {"t": "T09", "qid": "CN-6M-02", "pillar": "AI / Geopolitik", "why": "Innenblick in Chinas Top-KI-Labore, Open-Weight-Vorsprung und Compute-Engpässe."},
+    {"t": "T10", "qid": "CN-6M-04", "pillar": "Computing", "why": "Tiefste technische Quelle zur optischen Rechenzentrums-Vernetzung."},
+    {"t": "T11", "qid": "JP-1M-01", "pillar": "AI / Robotik", "why": "Faktenreiche Synthese aller 2026-Benchmarks."},
+    {"t": "T12", "qid": "JP-6M-01", "pillar": "Robotik", "why": "Japans industrielle Robotik- und Physical-AI-Strategie."},
+    {"t": "T13", "qid": "DE-1M-01", "pillar": "AI / Security", "why": "Europäische Bestandsaufnahme zu Tempo, Patchpocalypse und Agenten-Praxis."},
+    {"t": "T14", "qid": "DE-1M-02", "pillar": "AI / Wirtschaft", "why": "Verdichtet Aschenbrenner Letter 5, METR und Anthropic-Risikobericht."},
+    {"t": "T15", "qid": "DE-6M-02", "pillar": "Security / Querschnitt", "why": "Zentrale Quelle zur KI-getriebenen Post-Quantum-Wende."},
+    {"t": "T16", "qid": "KR-1M-01", "pillar": "AI / Safety", "why": "Aktuellste Analyse zur Brad-Smith-Warnung über nicht-menschliche KI-Kommunikation."},
+    {"t": "T17", "qid": "KR-6M-03", "pillar": "Robotik", "why": "Kritischster Daten-Flaschenhals der Robotik (Haptik/Taktilität)."},
+    {"t": "T18", "qid": "UK-1M-01", "pillar": "AI / Forschung", "why": "Primärquelle zu RSI, Interpretierbarkeit, AlphaGenome 2 und WeatherNext 3."},
+    {"t": "T19", "qid": "UK-6M-05", "pillar": "Computing", "why": "Konsolidierte Roadmap aller führenden Quanten-Plattformen."},
+    {"t": "T20", "qid": "FR-6M-01", "pillar": "Computing", "why": "Tiefste europäische Analyse zu Post-GPU-Architekturen."},
+    {"t": "T21", "qid": "FR-1M-01", "pillar": "Robotik", "why": "Realer End-to-End-Praxistest lokaler Edge-Embodied-AI."},
+    {"t": "T22", "qid": "RU-1M-01", "pillar": "Robotik", "why": "Industrie-Insider-Prognose außerhalb westlicher Narrative."},
+    {"t": "T23", "qid": "RU-6M-01", "pillar": "Computing", "why": "Unabhängige Messdaten zu lokaler AI-PC-Leistung bis 120B."},
+    {"t": "T24", "qid": "IN-1M-01", "pillar": "AI / Wirtschaft", "why": "Repräsentiert den weltgrößten Entwickler- und Enterprise-Markt."},
+    {"t": "T25", "qid": "ES-1M-01", "pillar": "AI / Forschung", "why": "Höchstbewertetes Video der Erhebung: Prüfung der KI-Mathematik-Revolution."}
+  ],
+  "extras": [
+    {"region": "DE", "title": "Fraunhofer IEM × The Morpheus zu KI & Post-Quantum-Security", "date": "29.12.2026", "url": "https://www.youtube.com/watch?v=H586hQrW2us"},
+    {"region": "DE", "title": "143-Modelle-Benchmark (The Morpheus Tutorials)", "date": "23.12.2026", "url": "https://www.youtube.com/watch?v=fL459sSi6xk"},
+    {"region": "KR", "title": "SK Hynix startet HBM4E-8-Hi-Massenproduktion", "date": "27.12.2026", "url": "https://www.youtube.com/watch?v=_RSSoebQr_I"},
+    {"region": "KR", "title": "IEDM 2026: 16-Layer-3D-DRAM, Samsung-Humanoide, 232 Mrd. USD Chip-Kredite", "date": "Dez. 2026", "url": "https://www.youtube.com/watch?v=TrR8y8TjImY"}
+  ]
+}

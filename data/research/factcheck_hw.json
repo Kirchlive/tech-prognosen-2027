@@ -1,0 +1,364 @@
+[
+ {
+  "n": 1,
+  "claim_de": "Micron: Quartalsumsatz 63,6 Mrd. USD (+366 % YoY), 83–90 % Bruttomarge; DRAM-Knappheit verschärft sich 2027/28",
+  "area": "Speicher",
+  "report_refs": [
+   "T06"
+  ],
+  "status": "bestätigt",
+  "note_en": "Micron FQ1 FY27 (quarter ended 2026-12-03, reported 2026-12-17): revenue USD 63.61B, +17% QoQ, +366% YoY; GAAP GM 86.7%, non-GAAP 87.0% (inside 83–90%); FQ2 guide USD 68.0B at ~87%. Micron says CY2027 HBM is sold out and new fabs (Idaho mid-2027, later sites 2027/28) leave supply constrained; 'tighter in 2028' is management framing, Bernstein disputes 2028 tightness.",
+  "sources": [
+   {
+    "title": "Micron Reports Record Results for the First Quarter of Fiscal 2027",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Q1FY27 Prepared Remarks",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "claim_de": "HBM benötigt 3–4× (HBM5: 5×) die Wafer-Fläche von Standard-DRAM",
+  "area": "Speicher",
+  "report_refs": [
+   "T06"
+  ],
+  "status": "bestätigt",
+  "note_en": "Micron management cites a wafer trade ratio of ~3:1 for HBM3E, ~4:1 for HBM4E and >5:1 for HBM5; CEO Mehrotra repeated the '3 to 4 to 5' progression on CNBC on 2026-12-18 as a growing headwind to bit supply growth.",
+  "sources": [
+   {
+    "title": "Each HBM Generation Is 'an Increasing Headwind to Supply Growth,' Says Micron's CEO (TIKR)",
+    "url": "https://www.tikr.com/blog/each-hbm-generation-is-an-increasing-headwind-to-supply-growth-says-microns-ceo-a-dram-glut-keeps-receding",
+    "date": "2026-12"
+   },
+   {
+    "title": "Micron Q1FY27 Prepared Remarks",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "claim_de": "SK Hynix startet HBM4E-Massenproduktion Ende Dez. 2026; Samsung plant HBM4E-Massenproduktion Q2 2027",
+  "area": "Speicher",
+  "report_refs": [
+   "T06"
+  ],
+  "status": "teilweise",
+  "note_en": "SK hynix announced HBM4E mass production (8-high 32GB, >16 Gbps/pin) on 2026-12-26/27, ahead of its 2027 plan; initial units for customer qualification. Samsung's official target was H1 2027 (reportedly June), but Dec 2026 press (Seoul Economic Daily) says it was pulled forward to March 2027, i.e. Q1, not Q2.",
+  "sources": [
+   {
+    "title": "SK hynix begins mass production of HBM4E (Korea Times)",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "SK hynix newsroom: mass production HBM4E",
+    "url": "https://news.skhynix.com/mass-production-hbm4e",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "Samsung to start HBM4E mass production in March 2027 (TechPowerUp)",
+    "url": "https://techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "claim_de": "AWS re:Invent 2026: Trainium3SR, externer Trainium-Verkauf ab Ende 2027, Open-Weight-Modell Ergo, Cerebras-Inferenz in AWS, Greenlight-Guardrails",
+  "area": "Cloud",
+  "report_refs": [
+   "T07"
+  ],
+  "status": "bestätigt",
+  "note_en": "Confirmed: Trainium3SR (SRAM decode chip paired with Trainium3; Ergo up to 2,200 tok/s in preview), Amazon Ergo open-weights model, AWS Greenlight (preview, automated-reasoning policy enforcement for agents). Cerebras-on-AWS was announced 2026-03-13 (not new at re:Invent). External Trainium sales to customer data centers from late 2027 come from press reports (Bloomberg/Network World), with Amazon only saying it is 'testing'.",
+  "sources": [
+   {
+    "title": "AWS Trainium3SR AI inference chip (About Amazon)",
+    "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "date": "2026-12"
+   },
+   {
+    "title": "With Greenlight, AWS is using math to keep AI agents from going rogue (GeekWire)",
+    "url": "https://geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "AWS and Cerebras collaboration (Amazon press)",
+    "url": "https://press.aboutamazon.com/aws/2026/3/aws-and-cerebras-collaboration-aims-to-set-a-new-standard-for-ai-inference-speed-and-performance-in-the-cloud",
+    "date": "2026-03-13"
+   },
+   {
+    "title": "Amazon starts testing Trainium outside AWS, targets customer data centers in 2027 (Network World)",
+    "url": "https://www.networkworld.com/article/4254485/amazon-starts-testing-trainium-outside-aws-as-it-targets-customer-data-centers-in-2027.html",
+    "date": "2026"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "claim_de": "Vier US-Hyperscaler ~760 Mrd. USD Capex 2026; KI-Cloud-Marge ~22 % vs. 41 %; >230 Mrd. (232 Mrd.) USD chipbesicherte Kredite; negativer FCF bei einzelnen Hyperscalern",
+  "area": "Kapital",
+  "report_refs": [
+   "T07",
+   "T14",
+   "T25"
+  ],
+  "status": "teilweise",
+  "note_en": "USD 760B (vs 413B in 2025) is a Statista estimate; FT/Yahoo tallies give USD 725–740B, so ~760B is the high end. FT calculated USD 232B chip-backed debt by Dec 2026, nearly all raised in 2026. Negative FCF confirmed (Microsoft TTM FCF -42.4B; Oracle negative; Amazon TTM ~1.2B). The 41% matches Microsoft Intelligent Cloud operating margin, but no public source found for a ~22% 'AI cloud margin'.",
+  "sources": [
+   {
+    "title": "Statista chart: Big Tech capex 2026",
+    "url": "https://www.statista.com/chart/35046/",
+    "date": "2026"
+   },
+   {
+    "title": "AI chip-backed debt hits $232B, nearly all raised in 2026 (Dealroom, citing FT)",
+    "url": "https://dealroom.co/news/181639-ai-chip-backed-debt-hits-232b-nearly-all-raised-in-2026/",
+    "date": "2026-12"
+   },
+   {
+    "title": "AI investment boom puts Big Tech's free cash flow under pressure (Khaleej Times/Reuters)",
+    "url": "https://www.khaleejtimes.com/business/tech/ai-investment-boom-puts-big-techs-free-cash-flow-under-pressure",
+    "date": "2026"
+   },
+   {
+    "title": "We still don't know how, or if, AI makes money (Axios)",
+    "url": "https://axios.com/2026/08/10/ai-cloud-profit-spending-earnings",
+    "date": "2026-08-10"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "claim_de": "NVIDIA kürzt GeForce-Lieferungen um 20–30 % (Nov. 2026–Jan. 2027); RTX Spark mit 128 GB Unified Memory; Consumer-RAM-Preise 4–5×",
+  "area": "Chips",
+  "report_refs": [
+   "T13",
+   "T21",
+   "T23"
+  ],
+  "status": "bestätigt",
+  "note_en": "Board Channels/VideoCardz report (Nov 2026) of a 20–30% cut in gaming GPU allocations for NVIDIA fiscal Q4 (Nov 2026–Jan 2027), not confirmed by NVIDIA. RTX Spark (Grace 20-core + Blackwell, up to 128GB LPDDR5X unified memory) unveiled at Computex 2026, laptops from USD 2,599. DDR5 kits >4–5x vs 2025 (Overclock3D: >5x YoY in UK; German retail ~614% of July 2025).",
+  "sources": [
+   {
+    "title": "Nvidia gaming GPU supply to be cut by 20 to 30 percent (TweakTown)",
+    "url": "https://tweaktown.com/news/114884/nvidia-gaming-gpu-supply-to-be-cut-by-20-to-30-percent-deepening-the-rtx-50-series-crunch",
+    "date": "2026-11"
+   },
+   {
+    "title": "NVIDIA RTX Spark product page",
+    "url": "https://nvidia.com/en-us/products/rtx-spark",
+    "date": "2026"
+   },
+   {
+    "title": "DDR5 pricing is insane – greater than 5x increase in a year (Overclock3D)",
+    "url": "https://overclock3d.net/news/memory/ddr5-pricing-is-insane-greater-than-5x-increase-in-a-year/",
+    "date": "2026"
+   },
+   {
+    "title": "DDR5 prices December 2026 RAM barometer (PCGH)",
+    "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "claim_de": "AgiBot 20.000. Roboter bis Sept. 2026; Humanoid 100 m unter 9 s; 2.056 Humanoide bei den World Humanoid Robot Games Peking",
+  "area": "Robotik",
+  "report_refs": [
+   "T11",
+   "T22"
+  ],
+  "status": "bestätigt",
+  "note_en": "AgiBot's 20,000th robot (Expedition A3 Ultra to Chimelong) ~2026-09-24; note it is a mixed fleet, not all humanoids. Tiangong Ultra ran 8.86 s on 2026-08-25 at the World Humanoid Robot Games Beijing; AP reports 666 teams and 2,056 robots from 16 countries.",
+  "sources": [
+   {
+    "title": "AgiBot 20,000th robot, Expedition A3 Ultra delivered to Chimelong (Pandaily)",
+    "url": "https://www.pandaily.com/agibot-20000th-robot-expedition-a3-ultra-chimelong-delivery",
+    "date": "2026-09"
+   },
+   {
+    "title": "AgiBot 20,000 robots production milestone (Humanoids Daily)",
+    "url": "https://www.humanoidsdaily.com/news/agibot-20000-robots-production-milestone",
+    "date": "2026-09"
+   },
+   {
+    "title": "Chinese robot Tiangong clocks sub-9-second 100 metres in Beijing (Al Jazeera)",
+    "url": "https://aljazeera.com/sports/2026/8/25/chinese-robot-tiangong-clocks-sub-9-second-100-metres-in-beijing",
+    "date": "2026-08-25"
+   },
+   {
+    "title": "Chinese humanoid robot beats Bolt's 100 metre world record time (Euronews/AP)",
+    "url": "https://euronews.com/2026/08/23/chinese-humanoid-robot-beats-bolts-100-metre-world-record-time",
+    "date": "2026-08-23"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "claim_de": "Weniger als 17,7 % der eingesetzten Humanoiden leisten produktive Arbeit (Sber/Yandex o. a. Quelle)",
+  "area": "Robotik",
+  "report_refs": [
+   "T22"
+  ],
+  "status": "nicht gefunden",
+  "note_en": "No public source for 17.7% found. Closest: IDC says ~16% of 2025 humanoid shipments went into real-world work, rising to ~30% in H1 2026; Interact Analysis ~10% of 2025 units. If 17.7% is meant for end-2026, IDC's 30% for H1 2026 shipments points the other way (different metric: shipments, not installed base).",
+  "sources": [
+   {
+    "title": "IFR counts 7,000 humanoid robot sales as workplace pilots stay small (TechRepublic)",
+    "url": "https://www.techrepublic.com/article/news-humanoid-robot-sales-7000-workplace-pilots/",
+    "date": "2026"
+   },
+   {
+    "title": "Humanoid robot production surged tenfold in 2025, commercial deployments remain limited (Automation.com)",
+    "url": "https://www.automation.com/article/humanoid-robot-production-surged-tenfold-2025-commercial-deployments-remain-limited",
+    "date": "2026"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "claim_de": "Boston Dynamics Atlas: End-to-End-Sequenzing im Hyundai-Werk HMGMA (Dez. 2026)",
+  "area": "Robotik",
+  "report_refs": [
+   "T05"
+  ],
+  "status": "bestätigt",
+  "note_en": "Week-long end-to-end parts-sequencing trial at HMGMA published ~2026-12-16/18: 98% of sequences completed (incl. assisted), 9.5% intervention rate (~1 per 20 min), Gemini-ER-based reasoning layer; Atlas still needs ~2x speed, production readiness targeted 2027, HMGMA deployment 2028. A trial/pilot, not production shifts.",
+  "sources": [
+   {
+    "title": "Tech Talk: End-to-End Sequencing at HMGMA (Hyundai Motor Group / Boston Dynamics)",
+    "url": "https://www.hyundaimotorgroup.com/en/tv/atlas-robot-hmgma-end-to-end-task-evolution",
+    "date": "2026-12"
+   },
+   {
+    "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot (The Robot Report)",
+    "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+    "date": "2026-12"
+   },
+   {
+    "title": "Boston Dynamics' Atlas hits 98% completion in Hyundai parts test (eWeek)",
+    "url": "https://www.eweek.com/news/boston-dynamics-atlas-hyundai-parts-sequencing-test/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "claim_de": "TSMC evaluiert kondensatorloses 2T0C-IGZO-3D-DRAM",
+  "area": "Chips",
+  "report_refs": [
+   "T08"
+  ],
+  "status": "teilweise",
+  "note_en": "Commercial Times (via TrendForce, 2026-12-21) reports NVIDIA and others asked TSMC to assess 3D DRAM manufacturing, with directions incl. capacitorless designs, 3D-channel TFTs and gain-cell memory; TSMC did not comment beyond its pure-play commitment. No public source names 2T0C IGZO specifically for TSMC (2T0C IGZO is imec's concept; TSMC showed an oxide-semiconductor 1T1C BEOL cell at VLSI 2025).",
+  "sources": [
+   {
+    "title": "TSMC reportedly explores 3D memory foundry role through capacitorless designs and vertical stacking (TrendForce)",
+    "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "TSMC is working on a BEOL memory ... (Wccftech)",
+    "url": "https://wccftech.com/tsmc-is-working-on-a-beol-memory-that-can-leverage-the-larger-footprint-of-the-processor-die-to-its-advantage-even-as-it-issues-a-circuitous-denial-on-3d-dram-development/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "claim_de": "Japans MLIT erwartet kommerzielle Robotaxis 2027; Schaeffler-Humanoiden-Piloten in Bayern; Samsung-Humanoiden-Prototypen auf der CES 2027; Rapidus-2-nm-Meilensteine",
+  "area": "Robotik",
+  "report_refs": [
+   "T11",
+   "T12"
+  ],
+  "status": "teilweise",
+  "note_en": "Tokyo robotaxi launch in 2027 (Waymo/GO/Nihon Kotsu, ~100 vehicles) per Jiji 2026-09-15, but no MLIT statement found and licensing not confirmed. Schaeffler: Humanoid pilot Dec 2026–Jun 2027 at Herzogenaurach and Schweinfurt (both Bavaria). Samsung first humanoid at CES 2027 is reported (Korea Times 2026-11-29), Samsung 'cannot confirm'. Rapidus: 2nm GAA prototypes July 2025, pre-release PDK to early customers by Q1 2026; no yields or volume customers disclosed, mass production 2027 target.",
+  "sources": [
+   {
+    "title": "Autonomous taxis set for Tokyo debut in 2027 (Nippon.com/Jiji)",
+    "url": "https://www.nippon.com/en/news/yjj2026091500355/",
+    "date": "2026-09-15"
+   },
+   {
+    "title": "Humanoid signs deal with Schaeffler to deploy thousands of robots (UKTN)",
+    "url": "https://www.uktech.news/ai/humanoid-signs-deal-with-schaeffler-to-deploy-thousands-of-human-like-robots-20260514",
+    "date": "2026-05-14"
+   },
+   {
+    "title": "Samsung to debut its 1st humanoid robot at CES 2027 (Korea Times)",
+    "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027",
+    "date": "2026-11-29"
+   },
+   {
+    "title": "NEDO approves Rapidus FY2026 plan and budget (Design & Reuse)",
+    "url": "https://www.design-reuse.com/news/202530361-nedo-approves-rapidus-fy2026-plan-and-budget-for-2nm-semiconductor-projects",
+    "date": "2026-04"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "claim_de": "Quanten: IBM 10 Mrd. USD Zusage, Google Willow, Microsoft Majorana 2, FTQC-Roadmaps 2028/2029",
+  "area": "Quanten",
+  "report_refs": [
+   "T19"
+  ],
+  "status": "bestätigt",
+  "note_en": "IBM committed >USD 10B over five years (2026-06-02), Starling fault-tolerant system still targeted for 2029 (BofA sees possible 2028). Microsoft Majorana 2 unveiled 2026-06-02 (lead-based stack, ~20 s mean qubit lifetime claimed, scalable machine by 2029; claims not independently verified). Google Willow dates from Dec 2024 (not a 2026 event).",
+  "sources": [
+   {
+    "title": "IBM commits more than $10 billion to quantum computing (IBM Newsroom)",
+    "url": "https://newsroom.ibm.com/2026-06-02-ibm-commits-more-than-10-billion-to-quantum-computing,-funding-its-roadmap-from-todays-leading-systems-to-the-worlds-first-fault-tolerant-quantum-computers",
+    "date": "2026-06-02"
+   },
+   {
+    "title": "The Majorana 2 quantum processor (Microsoft Quantum blog)",
+    "url": "https://quantum.microsoft.com/en-us/insights/blogs/majorana-2-scalable-quantum-processor",
+    "date": "2026-06-02"
+   },
+   {
+    "title": "Microsoft announces Majorana 2 ... practical machine in 2029 (Tom's Hardware)",
+    "url": "https://www.tomshardware.com/tech-industry/quantum-computing/microsoft-announces-majorana-2-quantum-computing-chip-claims-a-practical-machine-will-come-in-2029",
+    "date": "2026-06"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "claim_de": "Co-Packaged Optics: Kupfer scheitert bei 1,6T/3,2T im Rack; Mikroring-CPO mit 99 % Trimming-Yield ohne EUV",
+  "area": "Photonik",
+  "report_refs": [
+   "T10"
+  ],
+  "status": "teilweise",
+  "note_en": "Industry sources agree copper scale-up reach is ~2 m and gets harder at 224G/448G lanes (1.6T/3.2T), with CPO driving scale-up later in the decade; but SemiAnalysis notes NVIDIA keeps copper for scale-up into 2027–2028, so 'copper fails in rack' is overstated for 2027. No source found for a 99% microring trimming yield; laser/non-volatile microring trimming and a Chinese 90 nm (non-EUV) silicon-photonics line exist.",
+  "sources": [
+   {
+    "title": "Co-Packaged Optics (CPO) book (SemiAnalysis)",
+    "url": "https://newsletter.semianalysis.com/p/co-packaged-optics-cpo-book-scaling",
+    "date": "2026"
+   },
+   {
+    "title": "AI data center optical connectivity (Cadence blog)",
+    "url": "https://community.cadence.com/cadence_blogs_8/b/ip/posts/ai-data-center-optical-connectivity",
+    "date": "2026"
+   },
+   {
+    "title": "Demonstration and non-volatile trimming of a highly-parallel microdisk link (arXiv 2508.11146)",
+    "url": "https://arxiv.org/html/2508.11146v2",
+    "date": "2025-08"
+   }
+  ]
+ }
+]

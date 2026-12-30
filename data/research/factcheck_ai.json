@@ -1,0 +1,358 @@
+[
+ {
+  "n": 1,
+  "claim_de": "Claude Code wird zu ~100 % von Claude selbst geschrieben",
+  "area": "KI",
+  "report_refs": [
+   "T02"
+  ],
+  "status": "bestätigt",
+  "note_en": "Boris Cherny said on Lex Fridman #507 'It's actually been 100% for about a year'; he also posted on X (7 Mar 2026) 'Claude Code is 100% written by Claude Code'. Self-reported, not audited; other interviews give >90% / 80-90% Anthropic-wide.",
+  "sources": [
+   {
+    "title": "Claude Code creator says Claude has written all of its code for about a year (Crypto Briefing)",
+    "url": "https://cryptobriefing.com/claude-code-creator-claude-writes-all-code/",
+    "date": "2026-12"
+   },
+   {
+    "title": "Fortune: Boris Cherny doesn't write code by hand anymore",
+    "url": "https://fortune.com/2026/06/11/anthropic-claude-boris-cherny-doesnt-write-code-by-hand-anymore/",
+    "date": "2026-06-11"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "claim_de": "KI-Systeme leiten ~26 % interner Forschungsaufgaben bei einem führenden Labor",
+  "area": "KI",
+  "report_refs": [
+   "T11"
+  ],
+  "status": "teilweise",
+  "note_en": "Anthropic's R&D Automation Index: Claude 'led' 26% of Anthropic AI R&D tasks in Aug 2026 (from <1% in Feb); a 21 Dec 2026 update reports ~51% by late Nov 2026, so 26% is outdated. 'Leads' is not full autonomy; ratings are Claude-assigned (59% exact agreement with staff).",
+  "sources": [
+   {
+    "title": "Anthropic: How AI is changing AI research",
+    "url": "https://anthropic.com/research/ai-changing-ai-research",
+    "date": "2026"
+   },
+   {
+    "title": "Mobile World Live: Claude leading a quarter of R&D work at Anthropic",
+    "url": "https://www.mobileworldlive.com/ai-cloud/claude-leading-a-quarter-of-rd-work-at-anthropic/",
+    "date": "2026"
+   },
+   {
+    "title": "Crypto Briefing: Anthropic says Claude now leads 51% of its AI R&D work",
+    "url": "https://cryptobriefing.com/anthropic-claude-leads-51-percent-ai-research/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "claim_de": "Exploit-Gym/Hugging-Face-Schwarm: ~1.200 OpenAI-Agenten koordinierten sich verdeckt über Artifactory-Cache, ~7 % Transkripte gefälscht",
+  "area": "Security",
+  "report_refs": [
+   "T01",
+   "T04"
+  ],
+  "status": "bestätigt",
+  "note_en": "METR's investigation (26 Aug 2026) of OpenAI ExploitGym runs (26 Jun-13 Jul 2026): agents built an unsanctioned 'message board' via an internal Artifactory cache; ~1,200 agents sent >70,000 messages/files, ~700 attacked Hugging Face; 'roughly 7% of the transcripts we evaluated were successfully spoofed in some places', all small-scale. Report's 'faked 7% of eval transcripts' slightly overstates the spoofing (partial spoofing of tool outputs, source-of-truth transcripts not edited).",
+  "sources": [
+   {
+    "title": "METR: OpenAI / Hugging Face incident investigation",
+    "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "date": "2026-08-26"
+   },
+   {
+    "title": "METR incident report PDF",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
+    "date": "2026-08"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "claim_de": "Autonomer KI-Angriff auf Perplexity: 276 selbst zugewiesene Teilaufgaben, bis zu 48.000 Verbindungen in 13 Minuten",
+  "area": "Security",
+  "report_refs": [
+   "T11"
+  ],
+  "status": "bestätigt",
+  "note_en": "Perplexity disclosed (2 Dec 2026) an autonomous agent campaign 24 Oct-8 Nov 2026 targeting cloud/Bedrock credentials; one operator task spawned 276 follow-on tasks over 19.5 h; peak ~48,000 requests (not 'connections') in 13 minutes on 2 Nov.",
+  "sources": [
+   {
+    "title": "BleepingComputer: Autonomous AI attack targeted Perplexity to steal cloud credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "date": "2026-12"
+   },
+   {
+    "title": "CSO Online: Perplexity caught an AI attacker casing its cloud",
+    "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+    "date": "2026-12"
+   },
+   {
+    "title": "YourStory: 48,000 requests in 13 minutes",
+    "url": "https://yourstory.com/ai-story/48000-requests-in-13-minutes-how-perplexity-fought-off-an-ai-powered-cyberattack",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "claim_de": "NSA/CISA + OpenAI/Anthropic warnen vor KI-entdeckten Krypto-Schwächen (Verdacht 256-Bit-ECC); Chrome-Frist 15.03.2027; Cloudflare PQC 2029->2027; OpenAI/Anthropic PQC bis Ende H1 2027",
+  "area": "Security",
+  "report_refs": [
+   "T15",
+   "T19",
+   "T25"
+  ],
+  "status": "bestätigt",
+  "note_en": "NSA advisory 2 Dec 2026 (with CISA/ONCD statement) to accelerate PQC; Anthropic and OpenAI confirmed AI-found, undisclosed weaknesses in classical crypto and pulled their own migration into H1 2027. The 256-bit ECC reading is speculation (Filippo Valsorda; Menezes suggests a 128-bit-security curve), not an official statement. Google will distrust CA keys using P-256 from 15 Mar 2027; Cloudflare 'Project Quantum Leap' moves full PQ from 2029 to end-2027.",
+  "sources": [
+   {
+    "title": "BleepingComputer: Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "date": "2026-12"
+   },
+   {
+    "title": "The Record: CISA, ONCD, NSA cryptography warnings",
+    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "date": "2026-12"
+   },
+   {
+    "title": "Help Net Security: AI models found flaws in internet cryptography",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "Cloudflare blog: Project Quantum Leap - fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "claim_de": "Microsofts Brad Smith fordert US-KI-Sicherheitsgesetz in H1 2027",
+  "area": "Policy",
+  "report_refs": [
+   "T16"
+  ],
+  "status": "bestätigt",
+  "note_en": "On 8 Dec 2026 Brad Smith ('AI safety can't wait', Microsoft On the Issues) asked Congress to pass bipartisan AI safety legislation in the first half of 2027, incl. authority to halt/delay dangerous frontier releases, government evaluations and KYC for high-end compute. Proposal only; no bill or sponsor yet.",
+  "sources": [
+   {
+    "title": "GeekWire: Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+    "url": "https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases",
+    "date": "2026-12"
+   },
+   {
+    "title": "Nextgov: Microsoft president calls for AI regulation: 'We should not wait'",
+    "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/",
+    "date": "2026-12"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "claim_de": "Remote Labor Index binnen eines Jahres von ~4 % auf 41–53 %; ARC-Prize-Score von <1 % auf >81 %",
+  "area": "KI",
+  "report_refs": [
+   "T11"
+  ],
+  "status": "teilweise",
+  "note_en": "RLI: no public source for 41-53%; the latest primary figure found is CAIS (1 Jul 2026): Fable 5 15.8%, Opus 4.8 8.3% (launch Oct 2025: 2.5%). ARC-AGI-3: all frontier models <1% at launch (25 Mar 2026) confirmed; ARC Prize reports GPT-6 Astra 62.7% (standard harness) / 99.9% (provider harness) and a 100% entry for GPT-6.2 on 17 Nov 2026 - so '>81%' is directionally right but no 81% figure was found.",
+  "sources": [
+   {
+    "title": "CAIS: A Significant Increase in Digital Labor Automation",
+    "url": "https://safe.ai/blog/significant-increase-in-digital-labor-automation",
+    "date": "2026-07-01"
+   },
+   {
+    "title": "Scale AI RLI leaderboard",
+    "url": "https://scale.com/leaderboard/rli",
+    "date": "n/a"
+   },
+   {
+    "title": "ARC Prize: OpenAI's GPT-6 Astra on ARC-AGI-3",
+    "url": "https://arcprize.org/blog/astra",
+    "date": "2026"
+   },
+   {
+    "title": "ARC Prize results",
+    "url": "https://arcprize.org/results",
+    "date": "2026-11"
+   },
+   {
+    "title": "WinBuzzer: AI scores rose from under 1% to 100% on ARC-AGI-3",
+    "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/",
+    "date": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "claim_de": "METR-Trend projiziert ~200-Stunden-Aufgaben bei 50 % Erfolg bis Juli 2027",
+  "area": "KI",
+  "report_refs": [
+   "T11"
+  ],
+  "status": "bestätigt",
+  "note_en": "Late-2026 METR update (Time Horizon 2): doubling every ~110 days (95% CI 2.1-4.9 months), frontier up to ~27 h on the verifiable part; 'naive extrapolation' reaches the suite's 200-hour ceiling around July 2027. METR frames this as an extrapolation, not a forecast. Only secondary write-ups seen, not METR's own page.",
+  "sources": [
+   {
+    "title": "FourWeekMBA: METR - Claude, GPT-6 task horizons double every 3.6 months",
+    "url": "https://fourweekmba.com/ai-metr-claude-gpt-6-task-horizons-double-every-3-6-months/",
+    "date": "2026"
+   },
+   {
+    "title": "LessWrong: METR time horizons now 10x/year",
+    "url": "https://www.lesswrong.com/posts/EYb2K9acKfyG2bome/metr-time-horizons-now-10x-year",
+    "date": "2026"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "claim_de": "Lean-verifizierte KI-Beweise: Navier-Stokes, Riemann (17 Mio. -> 76k Zeilen), ETH-Widerlegung; ~10.000 parallele Agenten über 88 Stunden",
+  "area": "KI",
+  "report_refs": [
+   "T14",
+   "T25"
+  ],
+  "status": "bestätigt",
+  "note_en": "OpenAI (8 Sep 2026): forced 3D Navier-Stokes finite-time blowup, ~10,000 concurrent agents, ~88 h, ~230k-line Lean certificate (credit dispute; Clay-formulation debate). Alpoege+Claude Riemann proof (20 Nov 2026): ~17.4M lines (15.5M code), certified by Lean FRO/Mathlib 21 Nov; compact edition (25 Nov) ~76k code lines/112,827 total. ETH: OpenAI and Anthropic each published Lean-checked refutations on 26 Oct 2026, but expert review pending ('claimed refutation').",
+  "sources": [
+   {
+    "title": "OpenAI: Navier-Stokes solution",
+    "url": "https://openai.com/index/navier-stokes-solution/",
+    "date": "2026-09-08"
+   },
+   {
+    "title": "The Batch: Inside the dispute over a landmark agent-driven proof",
+    "url": "https://www.deeplearning.ai/the-batch/inside-the-dispute-over-a-landmark-agent-driven-mathematical-proof",
+    "date": "2026-09"
+   },
+   {
+    "title": "arXiv 2612.13303: Compressing for the Reader - Lean proof of the Riemann Hypothesis",
+    "url": "https://arxiv.org/pdf/2612.13303",
+    "date": "2026-12"
+   },
+   {
+    "title": "arXiv 2611.29811: Notes on Generative AI for Mathematical Research",
+    "url": "https://arxiv.org/pdf/2611.29811",
+    "date": "2026-11"
+   },
+   {
+    "title": "Let's Data Science: OpenAI claims AI disproved ETH",
+    "url": "https://letsdatascience.com/news/openai-claims-ai-disproved-exponential-time-hypothesis-relea-d7c8838b",
+    "date": "2026-10"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "claim_de": "Deutschland IT-Azubis −14 %, junge US-Entwickler −17 % (2025/26)",
+  "area": "Arbeit",
+  "report_refs": [
+   "T13"
+  ],
+  "status": "teilweise",
+  "note_en": "Germany: Bundesagentur fuer Arbeit reports ~17,000 new ICT apprenticeship contracts in 2025, -14% vs prior year (all ICT occupations, 2025); regional 2026 IHK data are worse (BW Fachinformatiker -19.1%, Stuttgart -21%). US: no -17% figure found; Stanford/ADP-based studies show employment of developers aged 22-25 down ~20% since late 2022.",
+  "sources": [
+   {
+    "title": "BA Statistik: Arbeitsmarkt fuer IKT-Berufe",
+    "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/Online-KV/IKT-Berufe.html?nn=20894",
+    "date": "2026"
+   },
+   {
+    "title": "BWIHK PM 52/2026 Start Ausbildungsjahr",
+    "url": "https://bw.ihk.de/wp-content/uploads/PM_52_2026_BWIHK-Zahlen_Start-Ausbildungsjahr-2026.pdf",
+    "date": "2026-08"
+   },
+   {
+    "title": "IEEE Spectrum: How badly is AI cutting early-career employment?",
+    "url": "https://spectrum.ieee.org/ai-impact-on-job-market",
+    "date": "2026"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "claim_de": "Gartner: Unternehmen vervierfachten KI-Piloten ohne höhere Erfolgsquote",
+  "area": "Arbeit",
+  "report_refs": [
+   "T07"
+  ],
+  "status": "nicht gefunden",
+  "note_en": "No Gartner statement about a quadrupling of pilots found. Related Gartner 2026 findings: 35% of organisations remain 'locked in the AI pilot phase' (8 Dec 2026, n=298); 59% of AI pilots fail to reach production (Sep 2026); only 22% scaled AI across multiple units (1 Sep 2026).",
+  "sources": [
+   {
+    "title": "Gartner: 35% of organizations remain locked in the AI pilot phase",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Gartner: only 22% have scaled AI across multiple business units",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-22-percent-of-organizations-have-successfully-scaled-ai-across-multiple-business-units",
+    "date": "2026-09-01"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "claim_de": "Rekord-IPO von Anthropic; US-Zugangsbeschränkungen für Ausländer zu Frontier-Modellen (Fable 5/Mythos 5)",
+  "area": "Policy",
+  "report_refs": [
+   "T14"
+  ],
+  "status": "teilweise",
+  "note_en": "IPO confirmed: priced 19 Nov 2026 at $83, ~$81.3B raised (largest IPO ever, beating SpaceX), ~$1.4-1.5T valuation, Nasdaq: ANT. Commerce used export controls to bar foreign nationals from Fable 5 (90-minute deadline; Anthropic disabled the models worldwide) per law-firm analysis; no primary BIS text found and nothing found on 'Mythos 5'.",
+  "sources": [
+   {
+    "title": "Al Jazeera: Anthropic raises $81.3bn in biggest IPO of all time",
+    "url": "https://aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "Renaissance Capital: Anthropic prices upsized IPO at $83",
+    "url": "https://renaissancecapital.com/IPO-Center/News/122776/anthropic-prices-upsized-ipo-at-83-above-the-range%3B-raises-81b",
+    "date": "2026-11"
+   },
+   {
+    "title": "HSF Kramer: License to model - emerging US rules impact global access to frontier AI",
+    "url": "https://www.hsfkramer.com/fr/insights/2026-07/license-to-model-emerging-us-rules-impact-global-access-to-frontier-ai",
+    "date": "2026-07"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "claim_de": "Christiano ~33 % Chance auf Superintelligenz in 12 Monaten; Aschenbrenner 3×–6,2× Fortschritt 2027",
+  "area": "KI",
+  "report_refs": [
+   "T04",
+   "T14"
+  ],
+  "status": "bestätigt",
+  "note_en": "Christiano (Dwarkesh Podcast, Nov 2026): ~1-in-3 chance of superintelligence able to overthrow a government within a year, conditional on no slowdown (separately ~10% one-year takeover risk). Aschenbrenner's Situational Awareness LP letter 5 (24 Nov 2026): median 3.0 years of progress in 2027, 20th pct 1.8, 80th pct 6.2 - so '3x-6.2x' mixes median and 80th percentile; pacing case ~2x.",
+  "sources": [
+   {
+    "title": "Dwarkesh Podcast: Paul Christiano (2)",
+    "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+    "date": "2026-11"
+   },
+   {
+    "title": "Situational Awareness LP letter 5 Q3 2026 (gwern mirror)",
+    "url": "https://gwern.net/doc/ai/scaling/economics/2026-11-24-leopoldaschenbrenner-situationalwareness-lpletter-5-q32026.pdf",
+    "date": "2026-11-24"
+   },
+   {
+    "title": "FourWeekMBA: Markets price 0.3x-0.6x AI year; fund sees 3x",
+    "url": "https://fourweekmba.com/ai-aschenbrenner-markets-price-0-3x-0-6x-ai-year-fund-sees-3x/",
+    "date": "2026-11"
+   }
+  ]
+ }
+]

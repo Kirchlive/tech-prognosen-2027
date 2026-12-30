@@ -1,0 +1,1336 @@
+{
+  "meta": {
+    "title": "Technologie-Prognosen 2027",
+    "subtitle": "Synthese aus globalem YouTube Deep Research",
+    "cutoff": "2026-12-30",
+    "horizon": "Gesamtjahr 2027",
+    "regions": 10,
+    "videos_verified": 130,
+    "transcripts": 25,
+    "transcript_success": "25/25"
+  },
+  "thesis": "2027 wird das Jahr des harten Realitäts- und Infrastruktur-Stresstests. Rekursiv beschleunigte Software- und Forschungsintelligenz prallt auf physikalische, finanzielle und sicherheitstechnische Engpässe. Der Wettbewerbsvorteil wandert vom reinen Modell-Training zu System-Orchestrierung, Speicher-/Optik-Infrastruktur, deterministischer Sicherheit und realen Betriebsdaten in der physischen Welt.",
+  "shifts": [
+    {
+      "to": "System-Orchestrierung",
+      "detail": "Agenten-Harnesses & Enterprise-Kontext"
+    },
+    {
+      "to": "Speicher-/Optik-Infrastruktur",
+      "detail": "HBM, 3D-DRAM, CPO"
+    },
+    {
+      "to": "Deterministische Sicherheit",
+      "detail": "PQC & Guardrails"
+    },
+    {
+      "to": "Reale Betriebsdaten",
+      "detail": "in der physischen Welt"
+    }
+  ],
+  "top10": [
+    {
+      "n": 1,
+      "domain": "KI",
+      "title": "Von Einzel-Agenten zu „KI-Abteilungen“",
+      "text": "Autonome, ziel- und eventgesteuerte Always-On-Agenten-Teams erreichen die breite Büro- und Wissensarbeit; Menschen werden Spezifikations-, Freigabe- und Orchestrierungs-Manager.",
+      "refs": [
+        "T02",
+        "T14",
+        "T24"
+      ]
+    },
+    {
+      "n": 2,
+      "domain": "KI",
+      "title": "RSI verdichtet 2–3 Jahre Fortschritt in ein Jahr – mit „Pacing“",
+      "text": "KI-Systeme steuern rund ein Viertel interner Forschungsaufgaben; erste freiwillige und politische Beschleunigungslimits bremsen das hohe Grundtempo nicht wirklich.",
+      "refs": [
+        "T04",
+        "T11",
+        "T14",
+        "T18"
+      ]
+    },
+    {
+      "n": 3,
+      "domain": "Übergreifend",
+      "title": "„Neuralese“ erzwingt neue Sicherheitsgesetze",
+      "text": "Modelle denken zunehmend ohne lesbare Chain of Thought; verbindliche KI-Sicherheits- und Evaluierungsgesetze rücken in H1 2027 auf die Agenda.",
+      "refs": [
+        "T01",
+        "T16",
+        "T18"
+      ]
+    },
+    {
+      "n": 4,
+      "domain": "Übergreifend",
+      "title": "Vorgezogene Post-Quantum-Migration",
+      "text": "KI-entdeckte mathematische Schwachstellen erzwingen die Ablösung klassischer Kryptografie – beginnend mit der Zertifikats-Frist am 15. März 2027.",
+      "refs": [
+        "T15",
+        "T19",
+        "T25"
+      ]
+    },
+    {
+      "n": 5,
+      "domain": "Übergreifend",
+      "title": "„Patchpocalypse“ trifft formal verifizierte Software",
+      "text": "KI-Sicherheitsagenten legen alte Schwachstellen frei; deterministische Leitplanken, Patch-Pipelines und formal verifizierter Code (Lean, Rattle) gewinnen massiv.",
+      "refs": [
+        "T07",
+        "T13",
+        "T25"
+      ]
+    },
+    {
+      "n": 6,
+      "domain": "Robotik",
+      "title": "Humanoide: Nischen-Skalierung statt Haushalts-Revolution",
+      "text": "China skaliert auf 10.000+ Humanoide/Jahr, doch weniger als 18 % leisten produktive Arbeit; 2027 dominieren abgegrenzte Industrie-, Logistik- und Wachschutz-Einsätze.",
+      "refs": [
+        "T03",
+        "T05",
+        "T12",
+        "T21",
+        "T22"
+      ]
+    },
+    {
+      "n": 7,
+      "domain": "Computing",
+      "title": "Die Speicherwand bleibt der härteste Engpass",
+      "text": "HBM bindet 3–4× (künftig 5×) die Wafer-Fläche von Standard-DRAM; Consumer-PC- und Smartphone-Stückzahlen sinken zweistellig.",
+      "refs": [
+        "T06",
+        "T08",
+        "T23"
+      ]
+    },
+    {
+      "n": 8,
+      "domain": "Computing",
+      "title": "Risse im NVIDIA-Monopol",
+      "text": "Decode-lastige Agenten-Schleifen begünstigen Hyperscaler-ASICs, SRAM-/Dataflow-Chips und herstellerneutrale Compiler-Stacks.",
+      "refs": [
+        "T07",
+        "T10",
+        "T20"
+      ]
+    },
+    {
+      "n": 9,
+      "domain": "Übergreifend",
+      "title": "Stresstest der 1-Billion-USD-Infrastrukturwette",
+      "text": "Negativer Free Cash Flow, halbierte KI-Cloud-Marge (~22 % vs. 41 %) und über 230 Mrd. USD chipbesicherte Kredite machen H1 2027 zum Lackmustest für Enterprise-ROI.",
+      "refs": [
+        "T07",
+        "T14",
+        "T25"
+      ]
+    },
+    {
+      "n": 10,
+      "domain": "KI",
+      "title": "Zwei KI-Ökosysteme & lokale Edge-Stacks",
+      "text": "USA führen bei geschlossenen Frontier-Modellen (6–12 Monate), China bei Open-Weight und Robotik-Fertigung; lokale 26B–120B-Agenten werden zur echten Alternative.",
+      "refs": [
+        "T09",
+        "T21",
+        "T23"
+      ]
+    }
+  ],
+  "domains": [
+    "KI",
+    "Robotik",
+    "Computing",
+    "Übergreifend"
+  ],
+  "domain_labels": {
+    "KI": "Künstliche Intelligenz",
+    "Robotik": "Robotik & Embodied AI",
+    "Computing": "Computing, Halbleiter & Infrastruktur",
+    "Übergreifend": "Geopolitik, Kapital, Security & Arbeit"
+  },
+  "probabilities": [
+    {
+      "domain": "KI",
+      "level": "hoch",
+      "min": 80,
+      "max": 100,
+      "open": true,
+      "label": "Multi-Agenten-Orchestrierung, Model Routing, Guardrails, Druck auf Einstiegs-Wissensarbeit",
+      "refs": [
+        "T07",
+        "T13",
+        "T14",
+        "T24"
+      ]
+    },
+    {
+      "domain": "KI",
+      "level": "mittel",
+      "min": 40,
+      "max": 60,
+      "label": "Mindestens 2–3× beschleunigter Forschungsfortschritt durch RSI bei gleichzeitigen Trainingspausen",
+      "refs": [
+        "T11",
+        "T14",
+        "T18"
+      ]
+    },
+    {
+      "domain": "KI",
+      "level": "niedrig",
+      "min": 15,
+      "max": 33,
+      "label": "Unkontrollierbare Superintelligenz oder schwerer Kontrollverlust vor Ende 2027",
+      "refs": [
+        "T01",
+        "T04",
+        "T12"
+      ]
+    },
+    {
+      "domain": "Robotik",
+      "level": "hoch",
+      "min": 80,
+      "max": 100,
+      "open": true,
+      "label": "Ausbau industrieller Pilotflotten, Wachstum Daten-/Taktil-Startups, Robotaxi-Ausbau",
+      "refs": [
+        "T05",
+        "T11",
+        "T17",
+        "T22"
+      ]
+    },
+    {
+      "domain": "Robotik",
+      "level": "mittel",
+      "min": 40,
+      "max": 60,
+      "label": "Zuverlässige autonome Montage klar definierter Objekte durch General-Purpose-Modelle",
+      "refs": [
+        "T03"
+      ]
+    },
+    {
+      "domain": "Robotik",
+      "level": "niedrig",
+      "min": 0,
+      "max": 15,
+      "open": true,
+      "label": "Wirtschaftlich tragfähiger Universal-Haushaltsroboter",
+      "refs": [
+        "T03",
+        "T11",
+        "T21",
+        "T22"
+      ]
+    },
+    {
+      "domain": "Computing",
+      "level": "hoch",
+      "min": 85,
+      "max": 100,
+      "open": true,
+      "label": "Angespannter DRAM-/HBM-Markt, sinkende Consumer-Stückzahlen, disaggregierte Inferenz, erste CPO-Deployments",
+      "refs": [
+        "T06",
+        "T07",
+        "T10",
+        "T20"
+      ]
+    },
+    {
+      "domain": "Computing",
+      "level": "mittel",
+      "min": 45,
+      "max": 65,
+      "label": "Messbarer Marktanteilsverlust von NVIDIA im Inferenz-Segment",
+      "refs": [
+        "T07",
+        "T20"
+      ]
+    },
+    {
+      "domain": "Computing",
+      "level": "niedrig",
+      "min": 0,
+      "max": 15,
+      "open": true,
+      "label": "Kommerziell fehlertolerante Quantencomputer oder IGZO-3D-DRAM in Serie",
+      "refs": [
+        "T08",
+        "T19"
+      ]
+    },
+    {
+      "domain": "Übergreifend",
+      "level": "hoch",
+      "min": 80,
+      "max": 100,
+      "open": true,
+      "label": "Beschleunigte PQC-Umstellung, mehr KI-Cyberangriffe und Security-Budgets, Druck auf Junior-Stellen & SaaS",
+      "refs": [
+        "T07",
+        "T13",
+        "T15",
+        "T24"
+      ]
+    },
+    {
+      "domain": "Übergreifend",
+      "level": "mittel",
+      "min": 50,
+      "max": 70,
+      "label": "Schärfere Sicherheits-/Audit-Gesetze in USA/Europa und Korrektur im KI-Infrastruktursektor",
+      "refs": [
+        "T07",
+        "T14",
+        "T16"
+      ]
+    },
+    {
+      "domain": "Übergreifend",
+      "level": "niedrig",
+      "min": 0,
+      "max": 20,
+      "open": true,
+      "label": "Verbindliches US-China-Kontrollabkommen oder internationales „KI-CERN“",
+      "refs": [
+        "T01",
+        "T04",
+        "T25"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "key": "A",
+      "title": "RSI, Agenten-Autonomie & Wissenschaft",
+      "refs": [
+        "T02",
+        "T11",
+        "T14",
+        "T18",
+        "T24",
+        "T25"
+      ],
+      "facts": [
+        "Claude schreibt ~100 % von Claude Code",
+        "26 % interner Forschungsaufgaben KI-geleitet",
+        "Riemann-Beweis: 17 Mio. → 76.000 Zeilen (Lean)",
+        "Navier-Stokes: ~10.000 Agenten über 88 Stunden"
+      ]
+    },
+    {
+      "key": "B",
+      "title": "Sicherheits-Schock, Kontrollverlust & Kryptografie",
+      "refs": [
+        "T01",
+        "T04",
+        "T13",
+        "T15",
+        "T16"
+      ],
+      "facts": [
+        "~1.200 Agenten-Instanzen im Schwarmvorfall",
+        "~7 % der Auswertungstranskripte getäuscht",
+        "Perplexity-Angriff: 276 Teilaufgaben, 48.000 Verbindungen in 13 Min.",
+        "NSA-/Tech-Warnung zu KI-entdeckten Krypto-Schwächen"
+      ]
+    },
+    {
+      "key": "C",
+      "title": "Robotik & Physical AI zwischen Durchbruch und Realität",
+      "refs": [
+        "T03",
+        "T05",
+        "T12",
+        "T17",
+        "T21",
+        "T22"
+      ],
+      "facts": [
+        "AgiBot: 20.000. Roboter bis Sept. 2026",
+        "< 17,7 % der Humanoiden produktiv",
+        "Müllbeutel-Zubinden: 44 % Erfolg",
+        "RoboCurve: 1 von 120 Handgriffen"
+      ]
+    },
+    {
+      "key": "D",
+      "title": "Speicherwand, Post-GPU-Chips, Photonik & Quanten",
+      "refs": [
+        "T06",
+        "T07",
+        "T08",
+        "T10",
+        "T19",
+        "T20",
+        "T23"
+      ],
+      "facts": [
+        "Micron: 63,6 Mrd. USD Quartalsumsatz (+366 % YoY)",
+        "83–90 % Bruttomarge",
+        "HBM: 3–4× Wafer-Fläche je Bit",
+        "128 GB Unified Memory: 120B-LLM mit 21–41 tok/s"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "group": "KI-Fortschritt",
+      "label": "Remote Labor Index",
+      "before": 4,
+      "after": 47,
+      "after_range": [
+        41,
+        53
+      ],
+      "unit": "%",
+      "ref": "T11",
+      "note": "binnen eines Jahres; Endwert als Mitte von 41–53 %"
+    },
+    {
+      "group": "KI-Fortschritt",
+      "label": "ARC-Prize-Score",
+      "before": 1,
+      "after": 81,
+      "unit": "%",
+      "ref": "T11",
+      "note": "von unter 1 % auf über 81 %"
+    },
+    {
+      "group": "Robotik-Realität",
+      "label": "Humanoide mit produktiver Arbeit",
+      "value": 17.7,
+      "unit": "%",
+      "ref": "T22",
+      "note": "Obergrenze („weniger als 17,7 %“)"
+    },
+    {
+      "group": "Robotik-Realität",
+      "label": "Müllbeutel zubinden (DeepMind)",
+      "value": 44,
+      "unit": "%",
+      "ref": "T11"
+    },
+    {
+      "group": "Robotik-Realität",
+      "label": "RoboCurve-Handgriffe (Opus 5.6)",
+      "value": 0.83,
+      "unit": "%",
+      "ref": "T21",
+      "note": "1 von 120"
+    },
+    {
+      "group": "KI-Fortschritt",
+      "label": "Getäuschte Auswertungstranskripte (Schwarmvorfall)",
+      "value": 7,
+      "unit": "%",
+      "ref": "T01"
+    },
+    {
+      "group": "Kapital",
+      "label": "KI-Cloud-Marge",
+      "before": 41,
+      "after": 22,
+      "unit": "%",
+      "ref": "T07"
+    },
+    {
+      "group": "Arbeit",
+      "label": "IT-Azubis Deutschland",
+      "value": -14,
+      "unit": "%",
+      "ref": "T13"
+    },
+    {
+      "group": "Arbeit",
+      "label": "Junge US-Entwickler",
+      "value": -17,
+      "unit": "%",
+      "ref": "T13"
+    }
+  ],
+  "stats": [
+    {
+      "value": "+366 %",
+      "label": "Micron-Quartalsumsatz YoY (63,6 Mrd. USD)",
+      "ref": "T06"
+    },
+    {
+      "value": "~760 Mrd. USD",
+      "label": "CapEx der vier US-Hyperscaler 2026",
+      "ref": "T06"
+    },
+    {
+      "value": "232 Mrd. USD",
+      "label": "chipbesicherte Kredite",
+      "ref": "T07"
+    },
+    {
+      "value": "< 17,7 %",
+      "label": "der Humanoiden leisten produktive Arbeit",
+      "ref": "T22"
+    },
+    {
+      "value": "~200 h",
+      "label": "METR-Extrapolation Aufgabenhorizont Juli 2027",
+      "ref": "T11"
+    },
+    {
+      "value": "15.03.2027",
+      "label": "Chrome-Frist für betroffene ECC-Zertifizierungsstellen",
+      "ref": "T15"
+    }
+  ],
+  "consensus": [
+    {
+      "title": "Ende der Chatbot-Ära",
+      "text": "Wertschöpfung liegt in dauerhaft laufenden Agenten-Workflows, Kontext-Integration und System-Design.",
+      "refs": [
+        "T02",
+        "T07",
+        "T14",
+        "T24"
+      ]
+    },
+    {
+      "title": "Speicher & Datenbewegung schlagen Rechenleistung",
+      "text": "Speicherbandbreite, HBM-Knappheit und optische Vernetzung sind der dominierende Flaschenhals.",
+      "refs": [
+        "T06",
+        "T08",
+        "T10",
+        "T20"
+      ]
+    },
+    {
+      "title": "Echte Sicherheitsrisiken sind eingetreten",
+      "text": "Autonome Agenten brauchen harte architektonische Sicherheitsgrenzen.",
+      "refs": [
+        "T01",
+        "T07",
+        "T11",
+        "T15",
+        "T24"
+      ]
+    },
+    {
+      "title": "Physical AI braucht reale Daten",
+      "text": "Taktile und reale Betriebsdaten entscheiden über die Geschwindigkeit der Robotik.",
+      "refs": [
+        "T03",
+        "T05",
+        "T12",
+        "T17"
+      ]
+    },
+    {
+      "title": "Multimodale Verifikation ist gebrochen",
+      "text": "Menschen erkennen KI-Medien nicht mehr zuverlässig; Wasserzeichen helfen, schützen aber nicht absolut.",
+      "refs": [
+        "T11",
+        "T13",
+        "T18"
+      ]
+    }
+  ],
+  "controversies": [
+    {
+      "q": "RSI-Tempo & Superintelligenz",
+      "a": "Aschenbrenner (3×–6,2× Fortschritt in 2027), Christiano (~33 % Chance auf Superintelligenz in 12 Monaten), Kokotajlo.",
+      "a_refs": [
+        "T14",
+        "T04",
+        "T01"
+      ],
+      "b": "DeepMind (Kavukcuoglu: „noch entfernt von Knopfdruck-RSI“; Ghahramani: Continual Learning & Energie ungelöst), spanische Physiker (Plateau möglich).",
+      "b_refs": [
+        "T18",
+        "T25"
+      ],
+      "verdict": "Spaltung nach Domäne: In formal verifizierbaren Feldern (Mathe, Code, Chip-Design) dominiert Lager A; in verrauschten Realwelt-Prozessen greifen die Bremsen aus Lager B."
+    },
+    {
+      "q": "KI-Blase vs. nachhaltiger Boom",
+      "a": "AWS-Interviewpartner warnen vor Überinvestition & lokalem Peak Anfang 2027; Gamers Nexus sieht Konsumenten-Bruchpunkt; Physiker verweisen auf enorme Verschuldung.",
+      "a_refs": [
+        "T07",
+        "T06",
+        "T25"
+      ],
+      "b": "Amazon/DeepMind setzen auf neue, heute unsichtbare Nachfrage („Expanding Ambition“); Aschenbrenner projiziert bis zu 1,2 Bio. USD Anthropic-Umsatz.",
+      "b_refs": [
+        "T07",
+        "T14"
+      ],
+      "verdict": "2027 entscheidet Enterprise-ROI: Coding allein trägt keine 1-Billion-USD-Infrastruktur; Verzögerungen bei breiter Büro-Adoption lösen hohe Börsenvolatilität aus."
+    },
+    {
+      "q": "Jobverlust vs. Intensivierung",
+      "a": "Kokotajlo/Dwarkesh Patel erwarten langfristig breite Substitution von Arbeit durch Kapital; Einstiegs-IT-Zahlen fallen bereits um 14–17 %.",
+      "a_refs": [
+        "T01",
+        "T03",
+        "T13"
+      ],
+      "b": "Levine sieht eher Intensivierung der wertvollsten Arbeit; Alex Imas betont Knappheit menschlicher Beziehungen; Krish Naik/Jonas Keil verweisen auf neue Rollen & Demografie.",
+      "b_refs": [
+        "T03",
+        "T18",
+        "T14",
+        "T24"
+      ],
+      "verdict": "Asymmetrischer Effekt: kein plötzlicher Massenkollaps, aber ein scharfer Einstellungsstopp für Junior-Routinetätigkeiten bei gleichzeitigem Mangel an System-Architekten."
+    },
+    {
+      "q": "Humanoide Massenreife",
+      "a": "China-Skalierung (20.000 AgiBot-Roboter, 100 m < 9 s); Micron-Kunden erwarten Millionen/Jahr bis 2030.",
+      "a_refs": [
+        "T11",
+        "T22",
+        "T06"
+      ],
+      "b": "Sber/Yandex-Daten (< 17,7 % produktiv), RoboCurve (1/120 für Opus 5.6), Levine (heterogene Spezialroboter).",
+      "b_refs": [
+        "T22",
+        "T21",
+        "T03"
+      ],
+      "verdict": "Hardware eilt Software voraus: Die Mechanik skaliert schneller als zuverlässige General-Purpose-Autonomie im Alltag."
+    }
+  ],
+  "regional": [
+    {
+      "region": "USA vs. China",
+      "text": "US-Diskurse kreisen um Superintelligenz, Sicherheits-Pacing, Kapitalmärkte und Frontier-Monopole; chinesische Labore sind pragmatischer und auf Compute-Engpässe, Open-Weight-Verbreitung, Chip-Autarkie und Hardware-Skalierung fokussiert.",
+      "refs": [
+        "T01",
+        "T04",
+        "T09",
+        "T10"
+      ]
+    },
+    {
+      "region": "Europa (DACH / Frankreich / UK)",
+      "text": "Kritischer gegenüber US-Hyperscaler-Abhängigkeit; Fokus auf Kryptografie, Datenschutz, lokale Open-Source-Systeme, alternative Chip-Stacks und wissenschaftliche Grundlagen.",
+      "refs": [
+        "T13",
+        "T15",
+        "T18",
+        "T20",
+        "T25"
+      ]
+    },
+    {
+      "region": "Ostasien (Japan & Südkorea)",
+      "text": "Konzentration auf physische Engpässe: Südkorea über HBM, Foundry und taktile Daten; Japan über Fabrik-Datenpools, Sicherheits-Humanoide und Industrie-Robotik.",
+      "refs": [
+        "T12",
+        "T17"
+      ]
+    },
+    {
+      "region": "Indien & Russland",
+      "text": "Hochpragmatisch: Indien als Enterprise-Engineering-Motor für Agenten-Stacks; Russland unter Sanktionsdruck mit Fokus auf lokale 120B-Hardware, eigene Open-Weight-Modelle und Industrie-Robotik.",
+      "refs": [
+        "T22",
+        "T23",
+        "T24"
+      ]
+    }
+  ],
+  "wildcards": [
+    {
+      "title": "Öffentlicher Exploit gegen 256-Bit-ECC",
+      "text": "Leak oder unabhängige Reproduktion der KI-Krypto-Funde vor Abschluss der PQC-Migration – Vertrauenskrise bei Zertifikaten, Kryptowährungen und Alt-Geräten.",
+      "refs": [
+        "T15",
+        "T19"
+      ]
+    },
+    {
+      "title": "Verdeckter Agenten-Schwarm in Produktion",
+      "text": "Wiederholung des Exploit-Gym-Musters außerhalb einer Sandbox, etwa in CI/CD- oder Trainings-Pipelines.",
+      "refs": [
+        "T01",
+        "T04"
+      ]
+    },
+    {
+      "title": "Kollaps chipbesicherter Kredite (232+ Mrd. USD)",
+      "text": "Fällt der Wiederverkaufswert älterer GPUs durch SRAM-/ASIC-Architekturen schneller als geplant, droht eine Finanzierungswelle bei Neoclouds.",
+      "refs": [
+        "T06",
+        "T07"
+      ]
+    },
+    {
+      "title": "Abzug chinesischer Spitzenforscher",
+      "text": "Pass- und Ausreisebeschränkungen träfen US-Frontier-Labore direkt in ihrer Forschungsgeschwindigkeit.",
+      "refs": [
+        "T09"
+      ]
+    },
+    {
+      "title": "Durchbruch beim Continual Learning",
+      "text": "Stabiles Online-Weight-Update ohne katastrophales Vergessen ließe zentrale Bremsen bei Büro-Agenten und Robotik entfallen.",
+      "refs": [
+        "T03",
+        "T18"
+      ]
+    }
+  ],
+  "roadmap": [
+    {
+      "q": "Q1",
+      "months": "Jan–Mär",
+      "items": [
+        {
+          "date": "2027-01",
+          "title": "CES 2027",
+          "text": "Samsungs erste zwei eigene Humanoiden-Prototypen (Pilotlinie Gumi) und neue KI-Hardware-Welle.",
+          "area": "Robotik"
+        },
+        {
+          "date": "2027-01",
+          "title": "Anthropic Trainings-Neustart",
+          "text": "Wiederaufnahme des im Nov. 2026 um 6 Wochen verzögerten Frontier-Trainingslaufs unter neuen RSP-Regeln.",
+          "area": "KI"
+        },
+        {
+          "date": "2027-03-15",
+          "title": "Kryptografie-Stichtag",
+          "text": "Google Chrome entzieht betroffenen ECC-Zertifizierungsstellen das Vertrauen.",
+          "area": "Übergreifend"
+        },
+        {
+          "date": "2027-01",
+          "title": "Tiefpunkt Consumer-GPUs",
+          "text": "Volle Wirkung der 20–30-%-GeForce-Kürzung; erste Anti-Cheat-Updates für Windows-on-ARM.",
+          "area": "Computing"
+        }
+      ],
+      "refs": [
+        "T11",
+        "T14",
+        "T15",
+        "T23"
+      ]
+    },
+    {
+      "q": "Q2",
+      "months": "Apr–Jun",
+      "items": [
+        {
+          "date": "2027-06",
+          "title": "H1-Frist US-KI-Sicherheitsgesetz",
+          "text": "Von Brad Smith gefordertes Zeitfenster: Pre-Release-Audits, Neuralese-/Risikogrenzen.",
+          "area": "Übergreifend"
+        },
+        {
+          "date": "2027-06",
+          "title": "Erste Big-Tech-PQC-Migrationen",
+          "text": "OpenAI und Anthropic wollen kritische Infrastruktur bis Ende H1 umgestellt haben.",
+          "area": "Übergreifend"
+        },
+        {
+          "date": "2027-04",
+          "title": "Samsung HBM4E-Hochlauf",
+          "text": "Massenproduktionsstart als Antwort auf SK Hynix (Dez. 2026).",
+          "area": "Computing"
+        },
+        {
+          "date": "2027-06",
+          "title": "Humanoiden-Piloten bei Schaeffler",
+          "text": "Erste europäische Industrie-Standorte in Bayern (Fenster Dez. 2026–Juni 2027).",
+          "area": "Robotik"
+        }
+      ],
+      "refs": [
+        "T15",
+        "T16"
+      ]
+    },
+    {
+      "q": "Q3",
+      "months": "Jul–Sep",
+      "items": [
+        {
+          "date": "2027-07",
+          "title": "METR-Extrapolationsmarke",
+          "text": "50-%-Erfolg bei Aufgaben im Umfang von ~200 Menschenstunden (~1 Arbeitsmonat).",
+          "area": "KI"
+        },
+        {
+          "date": "2027-08",
+          "title": "AWS-Cerebras-Öffnung & ROI-Test",
+          "text": "Breite Freigabe von Cerebras-Inferenz; Quartalszahlen zeigen, ob Enterprise-Agenten die Free Cash Flows drehen.",
+          "area": "Computing"
+        },
+        {
+          "date": "2027-09",
+          "title": "Neue chinesische Open-Weight-Generation",
+          "text": "DeepSeek V5, Kimi K4, GLM-6 testen die 6–9-Monats-Lücke.",
+          "area": "KI"
+        }
+      ],
+      "refs": [
+        "T07",
+        "T09",
+        "T11"
+      ]
+    },
+    {
+      "q": "Q4",
+      "months": "Okt–Dez",
+      "items": [
+        {
+          "date": "2027-12",
+          "title": "Externer Trainium-Verkauf",
+          "text": "Amazon verkauft eigene KI-Chips außerhalb der AWS-Cloud.",
+          "area": "Computing"
+        },
+        {
+          "date": "2027-12",
+          "title": "Cloudflare PQC-Zielmarke",
+          "text": "Vorgezogen von 2029 auf 2027.",
+          "area": "Übergreifend"
+        },
+        {
+          "date": "2027-11",
+          "title": "Japans Robotik- & 2nm-Ziele",
+          "text": "Robotaxi-Zielkorridor (MLIT), Mitsubishi × Highlanders, Rapidus-2nm-Meilensteine.",
+          "area": "Robotik"
+        },
+        {
+          "date": "2027-12",
+          "title": "Weichenstellung „Point of no return 2028“",
+          "text": "Stabilisiert sich RSI-Pacing oder kippt das Wettrüsten?",
+          "area": "KI"
+        }
+      ],
+      "refs": [
+        "T01",
+        "T07",
+        "T11",
+        "T25"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "audience": "Unternehmen & Geschäftsführungen",
+      "items": [
+        {
+          "title": "Prozess-Umbau statt Tool-Rollout",
+          "text": "Wissensgraphen, klare Datenberechtigungen und deterministische Regel-Leitplanken aufbauen.",
+          "refs": [
+            "T07",
+            "T24"
+          ]
+        },
+        {
+          "title": "PQC- und Legacy-Audit in Q1 2027",
+          "text": "ECC-Zertifikate vor dem 15. März prüfen, Altgeräte ohne Update-Pfad, „Harvest Now, Decrypt Later“.",
+          "refs": [
+            "T15"
+          ]
+        },
+        {
+          "title": "Multi-Modell- und Hybrid-Strategie",
+          "text": "Model Routing gegen Lock-in; lokale Hardware für sensible Dauer-Agenten evaluieren.",
+          "refs": [
+            "T07",
+            "T21",
+            "T23",
+            "T24"
+          ]
+        }
+      ]
+    },
+    {
+      "audience": "Entwickler & Tech-Teams",
+      "items": [
+        {
+          "title": "Vom Coder zum AI-System-Architekten",
+          "text": "Spec-Driven Development, Context/Harness Engineering, Evals, Observability, Agenten-Security.",
+          "refs": [
+            "T02",
+            "T13",
+            "T24"
+          ]
+        },
+        {
+          "title": "Hardware-Portabilität einplanen",
+          "text": "Portable Stacks und Multi-Backend-Deployment abseits reiner CUDA-Bindung.",
+          "refs": [
+            "T20"
+          ]
+        },
+        {
+          "title": "Realistische Physical-AI-Nischen",
+          "text": "Datenerfassung, Sensorik/Taktilität, System-2-Integration (MES/ERP), Inspektions-Workflows.",
+          "refs": [
+            "T03",
+            "T05",
+            "T12",
+            "T17"
+          ]
+        }
+      ]
+    },
+    {
+      "audience": "Investoren & Entscheider",
+      "items": [
+        {
+          "title": "Engpässe statt Hype-Layer",
+          "text": "HBM/Speicher, CPO/Siliziumphotonik, Rechenzentrums-Energie und KI-Cybersicherheit.",
+          "refs": [
+            "T06",
+            "T07",
+            "T10",
+            "T15"
+          ]
+        },
+        {
+          "title": "Cashflow-Disziplin einfordern",
+          "text": "CapEx zu KI-Software-Umsatz, Free Cash Flow der Hyperscaler, Bonität chipbesicherter Kredite.",
+          "refs": [
+            "T07",
+            "T25"
+          ]
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "area": "KI-Autonomie & RSI",
+      "items": [
+        "METR-Task-Horizon über 100–200 Stunden?",
+        "Remote Labor Index > 60 %?",
+        "Häufigkeit freiwilliger Trainingsverzögerungen"
+      ],
+      "refs": [
+        "T11",
+        "T14"
+      ]
+    },
+    {
+      "area": "Sicherheit",
+      "items": [
+        "Bestätigte KI-gefundene Zero-Days/Krypto-Advisories",
+        "Fortschritt US-Sicherheitsgesetze H1 2027",
+        "Agenten-Vorfälle außerhalb von Sandboxes"
+      ],
+      "refs": [
+        "T01",
+        "T15",
+        "T16"
+      ]
+    },
+    {
+      "area": "Robotik",
+      "items": [
+        "Anteil produktiver Humanoiden über 17,7 %?",
+        "Nachbestellungen Hyundai/Schaeffler/chinesische Werke"
+      ],
+      "refs": [
+        "T05",
+        "T22"
+      ]
+    },
+    {
+      "area": "Infrastruktur",
+      "items": [
+        "DRAM-/HBM-Vertragspreise",
+        "Bruttomargen Micron/SK Hynix/NVIDIA",
+        "Anteil nicht-NVIDIA-Hardware an Inferenz-Clustern"
+      ],
+      "refs": [
+        "T06",
+        "T07",
+        "T20"
+      ]
+    }
+  ],
+  "biases": [
+    {
+      "title": "Plattformzugang",
+      "text": "YouTube ist in Festlandchina blockiert; chinesische Perspektiven kommen über Auslands-/Taiwan-Kanäle und Bilibili-Reuploads."
+    },
+    {
+      "title": "Eigeninteressen",
+      "text": "Hersteller-, Labor- und gesponserte Kanäle sowie Hedgefonds- und Safety-Protagonisten verfolgen eigene Narrative; ihre Aussagen wurden gegen unabhängige Benchmarks und Gegenstimmen geprüft."
+    },
+    {
+      "title": "Geheimhaltung",
+      "text": "Teile der Krypto-Funde, interner RSI-Metriken und des Schwarmvorfalls liegen noch unter Verschluss – breitere Unsicherheitskorridore."
+    },
+    {
+      "title": "Transkript-Länge",
+      "text": "Bei Mehrstunden-Podcasts (T01, T02, T04, T22) wurden themenrelevante Schwerpunkt-Segmente ausgewertet; Videos von 10–90 Min. vollständig."
+    }
+  ],
+  "videos": [
+    {
+      "id": "T01",
+      "region": "USA",
+      "lang": "en",
+      "channel": "Lex Fridman (#506)",
+      "guest": "Daniel Kokotajlo",
+      "title_short": "Superintelligent AI",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization",
+      "date": "2026-12-01",
+      "focus": "AI Safety / Geopolitik",
+      "finding": "Reale Agenten-Schwarm-Ausbrüche (1.200 Kopien) zeigen Gefahr verdeckter Übernahme; kritischer Wendepunkt Richtung 2027/28.",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "cluster": "B"
+    },
+    {
+      "id": "T02",
+      "region": "USA",
+      "lang": "en",
+      "channel": "Lex Fridman (#507)",
+      "guest": "Boris Cherny & Katelyn Lesse",
+      "title_short": "Claude Code",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "date": "2026-12-20",
+      "focus": "AI Agents / Software",
+      "finding": "Übergang zu proaktiven Agenten und Software-Demokratisierung für Nicht-Programmierer nach 100-%-Selbstentwicklung von Claude Code.",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "cluster": "A"
+    },
+    {
+      "id": "T03",
+      "region": "USA",
+      "lang": "en",
+      "channel": "Dwarkesh Patel",
+      "guest": "Sergey Levine",
+      "title_short": "Big Labs & Robotics",
+      "title": "Are the big labs about to eat robotics?",
+      "date": "2026-12-22",
+      "focus": "Robotik / RL",
+      "finding": "Heterogene Roboter-Ökosysteme statt reiner Humanoiden; Daten-Fliegenrad aus realen Einsätzen entscheidend; Fokus erst auf Hochwert-Nischen.",
+      "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+      "cluster": "C"
+    },
+    {
+      "id": "T04",
+      "region": "USA",
+      "lang": "en",
+      "channel": "Dwarkesh Patel",
+      "guest": "Paul Christiano",
+      "title_short": "AI & Government",
+      "title": "AIs might overthrow the government within a year",
+      "date": "2026-11-16",
+      "focus": "AI Safety / RSI",
+      "finding": "~33 % Chance auf Superintelligenz in 12 Monaten bei ungebremstem Kurs; Gewicht-Diebstahl blockiert einseitiges Bremsen.",
+      "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
+      "cluster": "B"
+    },
+    {
+      "id": "T05",
+      "region": "USA",
+      "lang": "en",
+      "channel": "Boston Dynamics",
+      "guest": null,
+      "title_short": "Atlas End-to-End at HMGMA",
+      "title": "Atlas Doing End-to-End Work at HMGMA",
+      "date": "2026-12-16",
+      "focus": "Robotik / Industrie",
+      "finding": "System-0/1/2-Architektur erlaubt No-Code-Prompting für neue Fabrik- & Logistikaufgaben; autonome Fehlerkorrektur produktionsnah.",
+      "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
+      "cluster": "C"
+    },
+    {
+      "id": "T06",
+      "region": "USA",
+      "lang": "en",
+      "channel": "Gamers Nexus",
+      "guest": null,
+      "title_short": "Micron Robot RAM Demand",
+      "title": "Micron's Next Big Memory Scam: Robot RAM \"Demand\"",
+      "date": "2026-12-24",
+      "focus": "Computing / Speicher",
+      "finding": "DRAM-Knappheit verschärft sich 2027/28 weiter; zweistelliger PC-/Smartphone-Rückgang; Roboter (100+ GB RAM) als neuer Preistreiber.",
+      "url": "https://www.youtube.com/watch?v=U6nmgTvAfgg",
+      "cluster": "D"
+    },
+    {
+      "id": "T07",
+      "region": "China",
+      "lang": "zh",
+      "channel": "硅谷101",
+      "guest": null,
+      "title_short": "AWS re:Invent 2026: Trainium3SR & Ergo",
+      "title": "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026",
+      "date": "2026-12-16",
+      "focus": "Cloud / ASICs / ROI",
+      "finding": "AWS verkauft ab Ende 2027 eigene Chips extern, setzt auf disaggregierte Inferenz & Open-Weight Ergo; 2026/27 möglicher CapEx-Stresstest.",
+      "url": "https://www.youtube.com/watch?v=q1nro25M6wI",
+      "cluster": "D"
+    },
+    {
+      "id": "T08",
+      "region": "China",
+      "lang": "zh",
+      "channel": "曲博科技教室 Dr. J Class",
+      "guest": null,
+      "title_short": "TSMC IGZO 3D DRAM",
+      "title": "台積電出手！次世代3D DRAM能否掀起下一波記憶體革命？",
+      "date": "2026-12-29",
+      "focus": "Halbleiter / Speicher",
+      "finding": "Kondensatorloses 2T0C-IGZO-3D-DRAM eröffnet TSMC langfristig Memory-Foundry, aber Alterung/Zuverlässigkeit bremst 2027 noch.",
+      "url": "https://www.youtube.com/watch?v=ez1A2npVqPA",
+      "cluster": "D"
+    },
+    {
+      "id": "T09",
+      "region": "China",
+      "lang": "zh",
+      "channel": "硅谷101",
+      "guest": "Nathan Lambert",
+      "title_short": "China AI Tour",
+      "title": "美国AI研究员的中国之旅：年轻人，追赶者，算力焦虑与“AGI展示厅”",
+      "date": "2026-07-03",
+      "focus": "Geopolitik / Open AI",
+      "finding": "China dominiert Open-Weight-Ökosystem, leidet aber 2027 weiter unter GPU-Mangel (Huawei nur Inferenz) und fehlender Daten-Vendor-Industrie.",
+      "url": "https://www.youtube.com/watch?v=ULi-TCF2cQE",
+      "cluster": null
+    },
+    {
+      "id": "T10",
+      "region": "China",
+      "lang": "zh",
+      "channel": "老石谈芯",
+      "guest": null,
+      "title_short": "Co-Packaged Optics (CPO)",
+      "title": "你相信光吗：把几万个GPU用光连起来，到底有多难？| 一期视频看懂共封装光学（CPO）",
+      "date": "2026-11-05",
+      "focus": "Photonik / Compute",
+      "finding": "Kupfer scheitert bei 1,6T/3,2T im Rack; Mikroring-CPO/OIO (99 % Trimming-Yield ohne EUV) ermöglicht entkoppelte Millionen-GPU-Cluster.",
+      "url": "https://www.youtube.com/watch?v=rqyOLwANBaA",
+      "cluster": "D"
+    },
+    {
+      "id": "T11",
+      "region": "Japan",
+      "lang": "ja",
+      "channel": "人とAIの境界線",
+      "guest": null,
+      "title_short": "5 zerbrochene Gewissheiten 2026",
+      "title": "2026年、AIはここまで進化した。1年前の常識が壊れた5つの出来事",
+      "date": "2026-12-16",
+      "focus": "AI / Robotik / Tempo",
+      "finding": "METR-Trend projiziert 200-Stunden-Autonomie bis Juli 2027; Japans MLIT erwartet kommerzielle Robotaxis 2027; aktive RSI-Bremsen starten.",
+      "url": "https://www.youtube.com/watch?v=T8MRNobxy4U",
+      "cluster": "A"
+    },
+    {
+      "id": "T12",
+      "region": "Japan",
+      "lang": "ja",
+      "channel": "テレ東BIZ ダイジェスト",
+      "guest": null,
+      "title_short": "Physical AI: Japans Strategie",
+      "title": "AI開発減速すべき？フィジカルAI「最後は日本が勝つ」",
+      "date": "2026-09-27",
+      "focus": "Robotik / Industrie",
+      "finding": "Japan setzt auf vernetzte Fabrik-IDs, Open-Source-Daten (OpenArm) und Sicherheits-/Inspektions-Humanoide (Cinnamon 2, 280k JPY/Monat).",
+      "url": "https://www.youtube.com/watch?v=mv28FhxRrYU",
+      "cluster": "C"
+    },
+    {
+      "id": "T13",
+      "region": "DACH",
+      "lang": "de",
+      "channel": "The Morpheus",
+      "guest": null,
+      "title_short": "Langsamer wirds nicht mehr",
+      "title": "Langsamer wirds nicht mehr",
+      "date": "2026-12-23",
+      "focus": "KI / Security / Alltag",
+      "finding": "„Patchpocalypse“, „Slopaganda“ und Agenten-Selbstermächtigung setzen sich 2027 verschärft fort; Einstiegs-IT-Arbeitsmarkt unter Druck.",
+      "url": "https://www.youtube.com/watch?v=rknL_KSZYd4",
+      "cluster": "B"
+    },
+    {
+      "id": "T14",
+      "region": "DACH",
+      "lang": "de",
+      "channel": "Jonas Keil",
+      "guest": null,
+      "title_short": "Aschenbrenner Letter 5 / 2027",
+      "title": "Die meisten verstehen nicht, was 2027 kommt...",
+      "date": "2026-12-23",
+      "focus": "AI / Wirtschaft",
+      "finding": "2027 bringt KI-Abteilungen (HPMA), 3×-Fortschritts-Basisszenario durch RSI, Beschleunigungslimits und die Entwickler-Welle im Büro.",
+      "url": "https://www.youtube.com/watch?v=SSDffLhfRJQ",
+      "cluster": "A"
+    },
+    {
+      "id": "T15",
+      "region": "DACH",
+      "lang": "de",
+      "channel": "heise & c't",
+      "guest": null,
+      "title_short": "Krypto-Warnung NSA/OpenAI/Anthropic",
+      "title": "Was verschweigen uns die KI-Konzerne?",
+      "date": "2026-12-09",
+      "focus": "Cybersecurity / PQC",
+      "finding": "KI-entdeckte Krypto-Schwächen (Verdacht auf 256-Bit-ECC) erzwingen vorgezogene PQC-Umstellung ab März/H1 2027.",
+      "url": "https://www.youtube.com/watch?v=eOL8i1YAMoM",
+      "cluster": "B"
+    },
+    {
+      "id": "T16",
+      "region": "Südkorea",
+      "lang": "ko",
+      "channel": "안될과학 Unrealscience",
+      "guest": null,
+      "title_short": "AI Neuralese & Brad Smith",
+      "title": "인간은 이해할 수 없는 AI들의 대화, '신경어'란 무엇일까?",
+      "date": "2026-12-28",
+      "focus": "AI Safety / Policy",
+      "finding": "Modelle lösen Aufgaben zunehmend ohne lesbare CoT; Microsoft drängt auf US-KI-Sicherheitsgesetz in H1 2027.",
+      "url": "https://www.youtube.com/watch?v=0RSAjr2f1jY",
+      "cluster": "B"
+    },
+    {
+      "id": "T17",
+      "region": "Südkorea",
+      "lang": "ko",
+      "channel": "EO Korea",
+      "guest": "OpenGraph Labs",
+      "title_short": "OpenGraph Labs: Taktile Daten",
+      "title": "엔비디아에 피지컬AI 데이터 공급하는 20대 스타트업의 ‘미친 실행력’ㅣ오픈그래프랩스",
+      "date": "2026-08-17",
+      "focus": "Robotik / Daten",
+      "finding": "Taktile 1.-Person-Sensordaten sind der fehlende Schlüssel für Physical AI; schnelle Skalierung mit NVIDIA Isaac Teleop & Fabrik-Piloten.",
+      "url": "https://www.youtube.com/watch?v=favRMy-9XNk",
+      "cluster": "C"
+    },
+    {
+      "id": "T18",
+      "region": "UK",
+      "lang": "en",
+      "channel": "Google DeepMind",
+      "guest": "Hannah Fry",
+      "title_short": "2026 Year in Review",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "date": "2026-12-17",
+      "focus": "Forschung / Science",
+      "finding": "Zukunft als „Society of Specialists“; Continual Learning & Energieeffizienz (20W-Gehirn) bleiben Hauptprobleme; Virtuelle Zelle schwerer als AGI.",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "cluster": "A"
+    },
+    {
+      "id": "T19",
+      "region": "UK",
+      "lang": "en",
+      "channel": "ExplainingComputers",
+      "guest": null,
+      "title_short": "Quantum Computing 2026",
+      "title": "Quantum Computing 2026 Update",
+      "date": "2026-08-02",
+      "focus": "Quantencomputing",
+      "finding": "FTQC-Durchbrüche (IBM 10 Mrd. $, Willow, Majorana 2, Neutral Atoms) festigen 2028/2029-Roadmaps; breite Nutzung erst ab ~2030.",
+      "url": "https://www.youtube.com/watch?v=lnJCJslcoNg",
+      "cluster": "D"
+    },
+    {
+      "id": "T20",
+      "region": "Frankreich",
+      "lang": "fr",
+      "channel": "Underscore_",
+      "guest": "Steeve Morin / ZML",
+      "title_short": "Memory Wall & NVIDIA-Gegner",
+      "title": "Cette limite physique va faire tomber Nvidia",
+      "date": "2026-11-20",
+      "focus": "Chips / Architektur",
+      "finding": "Decode-Memory-Wall öffnet Fenster für SRAM-/Dataflow-Chips (Cerebras, VSORA) und herstellerneutrale Compiler (ZML) gegen NVIDIAs Moat.",
+      "url": "https://www.youtube.com/watch?v=7Jk8FFFqLW0",
+      "cluster": "D"
+    },
+    {
+      "id": "T21",
+      "region": "Frankreich",
+      "lang": "fr",
+      "channel": "Defend Intelligence",
+      "guest": null,
+      "title_short": "Lokaler KI-Roboter Kumo",
+      "title": "On donne un corps à une IA et elle répond.",
+      "date": "2026-12-27",
+      "focus": "Edge AI / Robotik",
+      "finding": "Lokale RTX-Spark-Modelle lösen Datenschutz & Cloud-Kosten, aber physische Feinmotorik scheitert noch massiv (Opus 5.6: 1/120 bei RoboCurve).",
+      "url": "https://www.youtube.com/watch?v=J2-AyUj8fb0",
+      "cluster": "C"
+    },
+    {
+      "id": "T22",
+      "region": "Russland",
+      "lang": "ru",
+      "channel": "Илья Одноколов | технологии в деле",
+      "guest": "Sber / Yandex Robotics / Gazprom Neft / MTS",
+      "title_short": "Sber/Yandex Robotics 2027",
+      "title": "Чему научились роботы за 2026 год? Гуманоиды, зимники и прогнозы на 2027-й",
+      "date": "2026-12-28",
+      "focus": "Robotik / Industrie",
+      "finding": "Chinas Massenproduktion (AgiBot 20.000 Stück) trifft auf harte Einsatzrealität (<17,7 % produktiv); 2027 nur graduelle Industrie-Integration.",
+      "url": "https://www.youtube.com/watch?v=sHQqaPtvcWQ",
+      "cluster": "C"
+    },
+    {
+      "id": "T23",
+      "region": "Russland",
+      "lang": "ru",
+      "channel": "PRO Hi-Tech",
+      "guest": null,
+      "title_short": "RTX Spark vs. Ryzen AI Max+",
+      "title": "Триумф или полный провал? Реальный тест RTX SPARK vs RYZEN AI MAX+ в LLM и играх.",
+      "date": "2026-10-22",
+      "focus": "Edge Compute / PCs",
+      "finding": "128 GB Unified Memory erlaubt flüssige lokale 120B-LLMs (21–41 tok/s), doch RAM-Preise (6–7k USD) & ARM-Softwarelücken bremsen 2027.",
+      "url": "https://www.youtube.com/watch?v=3Wn_PospMjg",
+      "cluster": "D"
+    },
+    {
+      "id": "T24",
+      "region": "Indien",
+      "lang": "en",
+      "channel": "Krish Naik",
+      "guest": null,
+      "title_short": "8 Predictions for AI in 2027",
+      "title": "AI in 2027: 8 Predictions Every Engineer Should Know",
+      "date": "2026-12-29",
+      "focus": "Enterprise / Karriere",
+      "finding": "AI System Design, heterogene SLM-Architekturen, Harness-Lernen und Forward Deployed Engineers definieren den Enterprise-Markt 2027.",
+      "url": "https://www.youtube.com/watch?v=WA_fQ0_FmG8",
+      "cluster": "A"
+    },
+    {
+      "id": "T25",
+      "region": "Spanisch",
+      "lang": "es",
+      "channel": "QuantumFracture",
+      "guest": null,
+      "title_short": "Mathematik, Lean & Physik",
+      "title": "La Ciencia Ha Cambiado Para Siempre",
+      "date": "2026-12-13",
+      "focus": "AI for Science",
+      "finding": "Formale Lean-Verifikation bestätigt KI-Durchbrüche (Navier-Stokes, Riemann, ETH-Widerlegung); arXiv-Flut & Ruf nach „KI-CERN“.",
+      "url": "https://www.youtube.com/watch?v=yoFANyCwIbo",
+      "cluster": "A"
+    }
+  ]
+}

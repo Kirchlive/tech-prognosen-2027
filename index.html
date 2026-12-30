@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technologie-Prognosen 2027</title>
+  <meta name="description" content="Synthese aus globalem YouTube Deep Research: 10 Sprachräume, 130 Videos, 25 Transkript-Tiefenanalysen – Prognosen für KI, Robotik, Halbleiter und Sicherheit im Jahr 2027, mit unabhängigem Faktencheck.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Cpath d='M7 22l6-7 5 4 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">Prognosen 2027</a>
+      <nav class="nav" aria-label="Abschnitte">
+        <a href="#top10">Top 10</a>
+        <a href="#wahrscheinlichkeiten">Wahrscheinlichkeiten</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#cluster">Cluster</a>
+        <a href="#kontext">Kontext-Daten</a>
+        <a href="#faktencheck">Faktencheck</a>
+        <a href="#debatten">Debatten</a>
+        <a href="#empfehlungen">Empfehlungen</a>
+        <a href="#quellen">25 Quellen</a>
+        <a href="#katalog">130 Videos</a>
+        <a href="#methodik">Methodik</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Farbschema wechseln">◐</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero"></section>
+
+    <section id="top10">
+      <div class="section-head">
+        <div class="kicker">Executive Summary</div>
+        <h2>Die 10 wichtigsten globalen Prognosen für 2027</h2>
+        <p class="ink2">Jede Prognose nennt die Transkripte, auf denen sie beruht. Ein Klick auf eine Quelle springt zum Video.</p>
+      </div>
+      <div class="filters" id="top10Filter"></div>
+      <div class="grid g2" id="top10Grid"></div>
+    </section>
+
+    <section id="wahrscheinlichkeiten">
+      <div class="section-head">
+        <div class="kicker">Eintrittswahrscheinlichkeiten</div>
+        <h2>Wie sicher ist was?</h2>
+        <p class="ink2">Die Wahrscheinlichkeitskorridore aus den vier Tiefenprognosen. Offene Enden („&gt; 80 %“, „&lt; 15 %“) laufen als Verlauf zum Rand aus.</p>
+      </div>
+      <div class="card" id="probChart"></div>
+    </section>
+
+    <section id="roadmap">
+      <div class="section-head">
+        <div class="kicker">Zeitstrahl</div>
+        <h2>Meilenstein-Roadmap 2027</h2>
+        <p class="ink2">Stichtage und erwartete Ereignisse pro Quartal, farblich nach Bereich.</p>
+      </div>
+      <div class="legend" id="roadmapLegend"></div>
+      <div class="roadmap" id="roadmapGrid"></div>
+    </section>
+
+    <section id="cluster">
+      <div class="section-head">
+        <div class="kicker">Transkript-Synthese</div>
+        <h2>Vier Erkenntnis-Cluster und ihr Quellennetz</h2>
+        <p class="ink2">Welche Videos tragen welche Aussagen? Die Matrix zeigt, welches Transkript welche Top-10-Prognose stützt. Das Balkendiagramm zählt alle Verweise im Bericht.</p>
+      </div>
+      <div class="grid g4" id="clusterGrid"></div>
+      <div class="card chart-card" style="margin-top:16px">
+        <h3>Quellen-Matrix: Top-10-Prognosen × Transkripte</h3>
+        <div class="sub">Gefüllte Zelle = Prognose stützt sich auf dieses Transkript; Farbe = Bereich. Hover zeigt Video und Prognose.</div>
+        <div class="matrix-wrap" id="matrix"></div>
+      </div>
+      <div class="grid g3" style="margin-top:16px">
+        <div class="card chart-card">
+          <h3>Wie oft wird jedes Transkript zitiert?</h3>
+          <div class="sub">Verweise in den Analyse-Abschnitten 1–6 des Berichts</div>
+          <div class="chart-box tall"><canvas id="citeChart" aria-label="Zitationen je Transkript"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Benchmark-Sprünge 2026 laut Bericht</h3>
+          <div class="sub">Vorher und nachher in Prozent; der Faktencheck relativiert beide Werte</div>
+          <div class="legend" id="jumpLegend"></div>
+          <div class="chart-box"><canvas id="jumpChart" aria-label="Benchmark-Sprünge"></canvas></div>
+          <p class="flag" id="jumpFlag"></p>
+        </div>
+        <div class="card chart-card">
+          <h3>Realitätscheck Robotik</h3>
+          <div class="sub">Erfolgs- und Produktivitätsquoten aus den Transkripten, in Prozent</div>
+          <div class="chart-box"><canvas id="robotChart" aria-label="Robotik-Quoten"></canvas></div>
+          <p class="flag" id="robotFlag"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontext">
+      <div class="section-head">
+        <div class="kicker">Zusätzliche Recherche</div>
+        <h2>Kontext-Daten zu den Prognosen</h2>
+        <p class="ink2">Unabhängig recherchierte Zeitreihen aus Primär- und Branchenquellen (METR, SEC-Filings, Micron, TrendForce, IDC, Omdia, Counterpoint). Hellere oder schraffierte Balken sind Prognosen oder Guidance.</p>
+      </div>
+      <div class="grid g2" id="contextGrid"></div>
+    </section>
+
+    <section id="faktencheck">
+      <div class="section-head">
+        <div class="kicker">Unabhängige Verifikation</div>
+        <h2>Faktencheck: 26 Kernaussagen</h2>
+        <p class="ink2">Zentrale Zahlen des Berichts wurden per Web-Recherche gegen Primär- und Sekundärquellen geprüft (Stand 30.12.2026). Zusätzlich wurden alle 25 Video-Quellen per YouTube-Metadaten verifiziert.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card" id="factSummary"></div>
+        <div class="card" id="videoVerify"></div>
+      </div>
+      <div class="filters" id="factFilter" style="margin-top:16px"></div>
+      <div class="table-wrap"><table class="data" id="factTable"></table></div>
+    </section>
+
+    <section id="debatten">
+      <div class="section-head">
+        <div class="kicker">Querschnittsanalyse</div>
+        <h2>Konsens, Kontroversen, regionale Brillen und Wildcards</h2>
+      </div>
+      <h3>Starker globaler Konsens</h3>
+      <div class="grid g3" id="consensusGrid"></div>
+      <h3 style="margin-top:32px">Offene Kontroversen</h3>
+      <div class="grid g2" id="controGrid"></div>
+      <h3 style="margin-top:32px">Regionale Divergenzen</h3>
+      <div class="grid g2" id="regionalGrid"></div>
+      <h3 style="margin-top:32px">Weak Signals &amp; Wildcards</h3>
+      <p class="ink2 small">Niedrige Wahrscheinlichkeit, extrem hoher Impact.</p>
+      <div class="grid g3" id="wildGrid"></div>
+    </section>
+
+    <section id="empfehlungen">
+      <div class="section-head">
+        <div class="kicker">Strategische Implikationen</div>
+        <h2>Handlungsempfehlungen und Frühindikatoren</h2>
+      </div>
+      <div class="grid g3" id="recoGrid"></div>
+      <h3 style="margin-top:32px">Monitoring-Dashboard 2027</h3>
+      <div class="grid g4" id="indicatorGrid"></div>
+    </section>
+
+    <section id="quellen">
+      <div class="section-head">
+        <div class="kicker">Phase 2</div>
+        <h2>Die 25 tiefenanalysierten Videos</h2>
+        <p class="ink2">Alle 25 Transkripte vollständig ausgelesen (25/25). Aufrufe und Laufzeiten per YouTube-Metadaten verifiziert.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card chart-card">
+          <h3>Herkunft der 25 Quellen</h3>
+          <div class="sub">Videos je Sprachraum</div>
+          <div class="chart-box short"><canvas id="regionChart" aria-label="Videos je Region"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Reichweite der 25 Quellen</h3>
+          <div class="sub">Aufrufe am 30.12.2026, logarithmische Skala</div>
+          <div class="chart-box short"><canvas id="reachChart" aria-label="Aufrufe der Quellen"></canvas></div>
+        </div>
+      </div>
+      <div class="filters" id="srcFilter" style="margin-top:16px"></div>
+      <div class="table-wrap"><table class="data" id="srcTable"></table></div>
+    </section>
+
+    <section id="katalog">
+      <div class="section-head">
+        <div class="kicker">Phase 1</div>
+        <h2>Der vollständige Katalog: 130 Videos aus 10 Sprachräumen</h2>
+        <p class="ink2">Aus diesem Pool wurden die 25 Videos für die Tiefenanalyse ausgewählt. Bewertet wurde in vier Dimensionen; die Top-25-Auswahl ist markiert.</p>
+      </div>
+      <div class="grid g4" id="catStats"></div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card chart-card">
+          <h3>Score-Verteilung</h3>
+          <div class="sub">Anzahl Videos je Gesamtscore-Stufe</div>
+          <div class="legend" id="histLegend"></div>
+          <div class="chart-box"><canvas id="histChart" aria-label="Score-Verteilung"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Reichweite vs. Qualität</h3>
+          <div class="sub">Aufrufe (log) gegen Gesamtscore: Reichweite sagt wenig über Substanz</div>
+          <div class="legend" id="scatterLegend"></div>
+          <div class="chart-box"><canvas id="scatterChart" aria-label="Aufrufe gegen Score"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Durchschnittlicher Score je Sprachraum</h3>
+          <div class="sub">Mittelwert der 13 Videos je Region; Skala ab 7,5</div>
+          <div class="chart-box"><canvas id="regionScoreChart" aria-label="Score je Region"></canvas></div>
+        </div>
+        <div class="card chart-card">
+          <h3>Veröffentlichungen pro Monat</h3>
+          <div class="sub">Juli bis Dezember 2026, nach Auswahl</div>
+          <div class="legend" id="monthLegend"></div>
+          <div class="chart-box"><canvas id="monthChart" aria-label="Veröffentlichungen pro Monat"></canvas></div>
+        </div>
+      </div>
+      <div class="card chart-card" style="margin-top:16px">
+        <h3>Bewertungsprofil je Sprachraum</h3>
+        <div class="sub">Mittelwerte der vier Dimensionen: Aktueller Stand (30 %), Vorkommnisse (25 %), Prognosekraft (25 %), Informationsdichte (20 %)</div>
+        <div class="matrix-wrap" id="dimHeat"></div>
+      </div>
+      <h3 style="margin-top:32px">Alle 130 Videos</h3>
+      <div class="filters" id="catFilter"></div>
+      <div class="count" id="catCount"></div>
+      <div class="table-wrap"><table class="data" id="catTable"></table></div>
+    </section>
+
+    <section id="methodik">
+      <div class="section-head">
+        <div class="kicker">Anhang</div>
+        <h2>Methodik, Kanäle und Limitationen</h2>
+      </div>
+      <div class="grid g2">
+        <div class="card" id="methodCard"></div>
+        <div class="card" id="biasCard"></div>
+      </div>
+      <h3 style="margin-top:32px">Regionenvergleich der Phase 1</h3>
+      <div class="table-wrap"><table class="data" id="regionTable"></table></div>
+      <h3 style="margin-top:32px">Trend-Landkarte Jul–Dez 2026</h3>
+      <div class="grid g3" id="trendGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Datenbasis: Deep-Research-Bericht (Phase 1 + Abschlussbericht), Stichtag 30.12.2026. Faktencheck und Kontext-Daten aus zusätzlicher Web-Recherche.
+    Rohdaten im <a href="https://github.com/Kirchlive/tech-prognosen-2027">GitHub-Repository</a> (<a href="REPORT.md">REPORT.md</a>, <a href="PHASE1.md">PHASE1.md</a>, <a href="data/">data/</a>).</p>
+  </footer>
+  <div class="tip" id="tip" role="tooltip"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
