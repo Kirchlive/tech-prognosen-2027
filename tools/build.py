@@ -147,6 +147,17 @@ def write_phase1_md(phase1, catalog):
     (ROOT / "PHASE1.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
+def stamp_assets():
+    """Append content hashes to asset URLs so browsers never mix cached and new files."""
+    import hashlib
+    html_path = ROOT / "index.html"
+    html = html_path.read_text(encoding="utf-8")
+    for name in ("style.css", "data.js", "app.js"):
+        digest = hashlib.sha1((ROOT / "assets" / name).read_bytes()).hexdigest()[:10]
+        html = re.sub(rf"assets/{re.escape(name)}\?v=[0-9a-z]+", f"assets/{name}?v={digest}", html)
+    html_path.write_text(html, encoding="utf-8")
+
+
 def main():
     report = json.loads((DATA / "report.json").read_text(encoding="utf-8"))
     phase1 = json.loads((DATA / "phase1.json").read_text(encoding="utf-8"))
@@ -183,6 +194,7 @@ def main():
     (DATA / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1),
                                        encoding="utf-8")
     write_phase1_md(phase1, catalog)
+    stamp_assets()
     print(f"catalog={len(catalog)} videos={len(report['videos'])} facts={len(fact)} "
           f"series={len(series)} citations={sum(report['citations'].values())} -> {out}")
 

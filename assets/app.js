@@ -541,7 +541,7 @@
       Chart.defaults.font.family = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
       Chart.defaults.color = css("--muted");
     }
-    clusterCharts(); contextCharts(); sourcesChartOnly(); catalog();
+    [clusterCharts, contextCharts, sourcesChartOnly, catalog].forEach((fn) => { try { fn(); } catch (e) { console.error(fn.name, e); } });
     if (!window.Chart) {
       document.querySelectorAll(".chart-box").forEach((b) => b.innerHTML = `<p class="muted small">Diagramm-Bibliothek konnte nicht geladen werden.</p>`);
     }
@@ -569,8 +569,8 @@
   }
 
   // Boot
-  hero(); top10(); probabilities(); roadmap(); clusters(); factcheck(); debates(); recommendations(); method();
-  sources(); catalogTable(); drawCharts();
+  const safe = (fn) => { try { fn(); } catch (e) { console.error(fn.name, e); } };
+  [hero, top10, probabilities, roadmap, clusters, factcheck, debates, recommendations, method, sources, catalogTable, drawCharts].forEach(safe);
   function sourcesChartOnly() {
     const regions = [...new Set(R.videos.map((v) => v.region))];
     mk("regionChart", { type: "bar", data: { labels: regions, datasets: [{ label: "Videos", data: regions.map((r) => R.videos.filter((v) => v.region === r).length), backgroundColor: css("--s1"), ...bar }] },
