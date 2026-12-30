@@ -6,6 +6,8 @@ Themenbereiche: Künstliche Intelligenz, Robotik & Embodied AI, Computing & Halb
 
 > Diese Datei wird von `tools/build.py` aus `data/phase1.json` und `data/catalog.tsv` erzeugt.
 
+> **Aktualisierung: DE-6M-09 (heise & c't, IFA 2026) und DE-1M-02 (Jonas Keil) durch zwei Everlast-AI-Videos ersetzt; damit wechselt auch T14.**
+
 ## 1. Executive Summary der Phase 1
 
 - **Durchbruch bei Autonomie, Mathematik & RSI:** ARC-AGI-Sprung, Lean-geprüfte Durchbrüche bei Jahrhundertproblemen (Navier-Stokes, Yang-Mills-Teilbeweise, Riemann-Debatte, ETH-Widerlegung), 100-%-Selbstentwicklung von Claude Code und mehr KI-geführte interne R&D.
@@ -27,7 +29,7 @@ Gesamtscore = 0.30 · Aktueller Stand (S) + 0.25 · Vorkommnisse (V) + 0.25 · P
 | USA (EN) | Lex Fridman · Dwarkesh Patel · Fireship · Boston Dynamics · Gamers Nexus | Matthew Berman, Bloomberg Tech, Hugging Face |
 | China / Sinosphäre (ZH) | 硅谷101 · 老石谈芯 · 极客湾Geekerwan · 曲博科技教室 · Mediastorm影视飓风 | 中天電視/USTV |
 | Japan (JA) | テレ東BIZ ダイジェスト · NewsPicks · いけともch · チャエン【AI研究所】 · 人とAIの境界線 | MBS NEWS |
-| Deutschland / DACH (DE) | The Morpheus · heise & c't · der8auer · Breaking Lab · Jonas Keil | Fraunhofer IEM |
+| Deutschland / DACH (DE) | The Morpheus · heise & c't · der8auer · Breaking Lab · Everlast AI | Fraunhofer IEM |
 | Südkorea (KO) | 슈카월드 · 조코딩 JoCoding · ITSub잇섭 · 안될과학 Unrealscience · EO Korea | 연합뉴스경제TV |
 | Russland (RU) | PRO Hi-Tech · Wylsacom · Илья Одноколов / RoboBusiness · ЭйАй Генератьон · DS Muesli | Rozetked, leonov_exe, Дмитрий Москаленко |
 | Großbritannien (EN-UK) | Google DeepMind · Computerphile · ExplainingComputers · The Royal Institution · Google for Developers – DeepMind Lab | – |
@@ -103,10 +105,10 @@ Gesamtscore = 0.30 · Aktueller Stand (S) + 0.25 · Vorkommnisse (V) + 0.25 · P
 | DE-6M-06 | [Projekt Unvernunft 2.0: Der schlechteste Zeitpunkt für meinen neuen PC](https://www.youtube.com/watch?v=mnGGlgdgJ_s) · der8auer | 08.11.2026 | 14:23 | 280 Tsd. | 8,5 / 8,0 / 8,0 / 8,5 → 8,25 | Detaillierte Analyse der Workstation-Plattformen und der extrem angespannten Hardware- und Speicherpreise im Spätherbst 2026. |
 | DE-6M-07 | [Diese 15 Erfindungen könnten Deutschland retten](https://www.youtube.com/watch?v=pJUKPfiwAS8) (SPRIND Made in Germany Awards) · Breaking Lab | 23.11.2026 | 2:13:14 | 175 Tsd. | 8,0 / 8,0 / 8,5 / 8,0 → 8,13 | Überblick über deutsche Deep-Tech- und KI-Sprunginnovationen der SPRIND in Energie, Medizin, Mobilität und KI mit Ausblick auf 2027. |
 | DE-6M-08 | [Dieser RTX-5090-Betrug ist wirklich dreist + China-Kupfer-Update](https://www.youtube.com/watch?v=VNdHckUjYZY) · der8auer | 06.09.2026 | 14:55 | 470 Tsd. | 8,0 / 8,5 / 7,5 / 8,5 → 8,10 | Forensische Hardware-Untersuchung zu gefälschten High-End-GPUs und Lieferketten-Manipulationen infolge der KI-bedingten GPU-Knappheit. |
-| DE-6M-09 | [Das war die IFA 2026!](https://www.youtube.com/watch?v=wBfkoYlAd8s) · heise & c't | 08.09.2026 | 13:32 | 30 Tsd. | 8,0 / 8,0 / 7,5 / 8,0 → 7,88 | Messebericht zu Consumer-AI-Hardware, chinesischen E-Autos/AI-Geräten und dem europäischen Auftritt von Unitree-Robotern. |
+| DE-6M-09 | [DAS ist der nächste Durchbruch! GPT-7, Roboter-RSI & Asimovs Gesetze (Markus Wulfmeier)](https://www.youtube.com/watch?v=SxiYOCPW8_c) · Everlast AI | 12.11.2026 | 1:10:51 | 83 Tsd. | 9,5 / 8,5 / 9,0 / 9,5 → 9,13 | Tiefeninterview mit Dr. Markus Wulfmeier (8 Jahre Google DeepMind / Kernteam Gemini Robotics, heute Chief Scientist bei Nomagic): Humanoide vs. bimanuelle/modulare Spezialroboter, 99,9-%-Zuverlässigkeit im Live-Betrieb (Zalando: 2 Mio. Picks/Monat), Grenzen von Sim-to-Real/Roboter-RSI und Europas Compute-Engpass. |
 | DE-6M-10 | [Chatkontrolle 2026: Das müsst ihr jetzt wissen](https://www.youtube.com/watch?v=fSzCyUxFJPA) · heise & c't | 16.07.2026 | 7:52 | 42 Tsd. | 8,0 / 8,5 / 8,0 / 8,0 → 8,13 | Einordnung des EU-Etappensiegs zur Aufweichung von Ende-zu-Ende-Verschlüsselung im Kontrast zu den gleichzeitigen Cybersicherheitswarnungen im KI-Zeitalter. |
 | DE-1M-01 **[T13]** | [Langsamer wirds nicht mehr](https://www.youtube.com/watch?v=rknL_KSZYd4) · The Morpheus | 23.12.2026 | 24:22 | 172 Tsd. | 9,5 / 9,0 / 9,5 / 9,0 → 9,28 | Pointierte Jahresbilanz 2026: „Slopaganda“, „Patchpocalypse“ durch KI-Zero-Day-Entdeckungen und warum 2026 das langsamste Technologiejahr der nächsten Dekade bleiben dürfte. |
-| DE-1M-02 **[T14]** | [Die meisten verstehen nicht, was 2027 kommt...](https://www.youtube.com/watch?v=SSDffLhfRJQ) · Jonas Keil | 23.12.2026 | 15:43 | 323 Tsd. | 9,0 / 9,0 / 9,5 / 9,0 → 9,13 | Fundierte Auswertung von Leopold Aschenbrenners Situational Awareness Letter 5 (Nov. 2026), METR-Beschleunigungsdaten, Anthropics 10.-Dez.-Risikobericht und Folgen für Büroarbeit 2027. |
+| DE-1M-02 **[T14]** | [KI steht vor der totalen Explosion (15 riesige Prognosen für 2027)](https://www.youtube.com/watch?v=TiuKfaFcF7I) · Everlast AI | 29.12.2026 | 25:39 | 160 Tsd. | 9,5 / 9,5 / 9,5 / 9,0 → 9,40 | Hochaktuelle Jahressynthese (9/10 Vorjahresprognosen eingetroffen) mit 15 konkreten 2027-Thesen: METR-Autonomie, unveröffentlichte Frontier-Modelle, Lean-Beweise, 10.000+ tok/s Inferenz- & Photonikchips, 120B-Modelle auf 22 GB, Custom Software vs. SaaS, Nullpersonenunternehmen, 17.000 Sicherheitslücken/Monat, Robotik und Rechenzentren im Orbit. |
 | DE-1M-03 | [Photonen-Detektoren auf Chips: Deutsche Technologie vor dem Durchbruch!](https://www.youtube.com/watch?v=vZxrwKXyebo) · Breaking Lab | 29.12.2026 | 18:30 | 80 Tsd. | 8,5 / 9,0 / 9,0 / 9,0 → 8,85 | Vor-Ort-Reportage bei Pixel Photonics (Münster/SPRIND) über integrierte Einzelphotonen-Detektoren (SNSPDs) auf optischen Chips als Schlüsselbaustein für skalierbare Quantencomputer. |
 
 ### Südkorea – 13 Videos
@@ -266,7 +268,7 @@ Weitere verifizierte Dezember-Highlights:
 | T11 | JP-1M-01 | AI / Robotik | [5 zerbrochene KI-Gewissheiten 2026 & Ausblick 2027](https://www.youtube.com/watch?v=T8MRNobxy4U) · 人とAIの境界線 | 9,50 | Faktenreiche Synthese aller 2026-Benchmarks. |
 | T12 | JP-6M-01 | Robotik | [KI verlangsamen? Physical AI als Japans Siegchance](https://www.youtube.com/watch?v=mv28FhxRrYU) · テレ東BIZ ダイジェスト | 8,78 | Japans industrielle Robotik- und Physical-AI-Strategie. |
 | T13 | DE-1M-01 | AI / Security | [Langsamer wirds nicht mehr](https://www.youtube.com/watch?v=rknL_KSZYd4) · The Morpheus | 9,28 | Europäische Bestandsaufnahme zu Tempo, Patchpocalypse und Agenten-Praxis. |
-| T14 | DE-1M-02 | AI / Wirtschaft | [Die meisten verstehen nicht, was 2027 kommt...](https://www.youtube.com/watch?v=SSDffLhfRJQ) · Jonas Keil | 9,13 | Verdichtet Aschenbrenner Letter 5, METR und Anthropic-Risikobericht. |
+| T14 | DE-1M-02 | AI / Wirtschaft | [KI steht vor der totalen Explosion (15 riesige Prognosen für 2027)](https://www.youtube.com/watch?v=TiuKfaFcF7I) · Everlast AI | 9,40 | Hochaktuelle Synthese mit 15 konkreten 2027-Thesen über alle Scope-Säulen; ersetzt Jonas Keil (thematisch redundant, 6 Tage älter). |
 | T15 | DE-6M-02 | Security / Querschnitt | [Was verschweigen uns die KI-Konzerne?](https://www.youtube.com/watch?v=eOL8i1YAMoM) · heise & c't | 9,13 | Zentrale Quelle zur KI-getriebenen Post-Quantum-Wende. |
 | T16 | KR-1M-01 | AI / Safety | [„Neuralese“: Wenn KI-Agenten unverständliche Sprachen entwickeln](https://www.youtube.com/watch?v=0RSAjr2f1jY) · 안될과학 Unrealscience | 9,40 | Aktuellste Analyse zur Brad-Smith-Warnung über nicht-menschliche KI-Kommunikation. |
 | T17 | KR-6M-03 | Robotik | [OpenGraph Labs: Taktile Daten für NVIDIAs Physical AI](https://www.youtube.com/watch?v=favRMy-9XNk) · EO Korea | 9,13 | Kritischster Daten-Flaschenhals der Robotik (Haptik/Taktilität). |

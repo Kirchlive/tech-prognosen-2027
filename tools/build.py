@@ -101,6 +101,8 @@ def write_phase1_md(phase1, catalog):
         "",
         "> Diese Datei wird von `tools/build.py` aus `data/phase1.json` und `data/catalog.tsv` erzeugt.",
         "",
+        f"> **{m['update']}**" if m.get("update") else "",
+        "",
         "## 1. Executive Summary der Phase 1",
         "",
     ]

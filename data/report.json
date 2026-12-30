@@ -576,17 +576,17 @@
     },
     {
       "q": "Jobverlust vs. Intensivierung",
-      "a": "Kokotajlo/Dwarkesh Patel erwarten langfristig breite Substitution von Arbeit durch Kapital; Einstiegs-IT-Zahlen fallen bereits um 14–17 %.",
+      "a": "Kokotajlo/Dwarkesh Patel erwarten langfristig breite Substitution von Arbeit durch Kapital; Einstiegs-IT-Zahlen fallen bereits um 14–17 %; Schmedding beziffert ~35 % rein digital erbringbare Stellen in Deutschland.",
       "a_refs": [
         "T01",
         "T03",
-        "T13"
+        "T13",
+        "T14"
       ],
-      "b": "Levine sieht eher Intensivierung der wertvollsten Arbeit; Alex Imas betont Knappheit menschlicher Beziehungen; Krish Naik/Jonas Keil verweisen auf neue Rollen & Demografie.",
+      "b": "Levine sieht eher Intensivierung der wertvollsten Arbeit; Alex Imas betont Knappheit menschlicher Beziehungen; Krish Naik verweist auf neue Rollen & Demografie.",
       "b_refs": [
         "T03",
         "T18",
-        "T14",
         "T24"
       ],
       "verdict": "Asymmetrischer Effekt: kein plötzlicher Massenkollaps, aber ein scharfer Einstellungsstopp für Junior-Routinetätigkeiten bei gleichzeitigem Mangel an System-Architekten."
@@ -599,7 +599,7 @@
         "T22",
         "T06"
       ],
-      "b": "Sber/Yandex-Daten (< 17,7 % produktiv), RoboCurve (1/120 für Opus 5.6), Levine (heterogene Spezialroboter).",
+      "b": "Sber/Yandex-Daten (< 17,7 % produktiv), RoboCurve (1/120 für Opus 5.6), Levine (heterogene Spezialroboter); Wulfmeier (Ex-DeepMind) im Everlast-Interview: Sprung von 90 % auf 99,9 % Zuverlässigkeit bremst die Robotik.",
       "b_refs": [
         "T22",
         "T21",
@@ -806,6 +806,12 @@
           "area": "Übergreifend"
         },
         {
+          "date": "2027-12",
+          "title": "Erste Rechenzentren im Orbit",
+          "text": "SpaceX plant nach FCC-Genehmigung den Start eigener Rechenzentrums-Satelliten; dazu Google Suncatcher und Starcloud.",
+          "area": "Computing"
+        },
+        {
           "date": "2027-11",
           "title": "Japans Robotik- & 2nm-Ziele",
           "text": "Robotaxi-Zielkorridor (MLIT), Mitsubishi × Highlanders, Rapidus-2nm-Meilensteine.",
@@ -822,7 +828,8 @@
         "T01",
         "T07",
         "T11",
-        "T25"
+        "T25",
+        "T14"
       ]
     }
   ],
@@ -970,7 +977,7 @@
     },
     {
       "title": "Eigeninteressen",
-      "text": "Hersteller-, Labor- und gesponserte Kanäle sowie Hedgefonds- und Safety-Protagonisten verfolgen eigene Narrative; ihre Aussagen wurden gegen unabhängige Benchmarks und Gegenstimmen geprüft."
+      "text": "Hersteller-, Labor- und gesponserte Kanäle sowie Hedgefonds-, Safety- und KI-Beratungs-Protagonisten (u. a. Schmedding/Everlast AI, T14) verfolgen eigene Narrative; ihre Aussagen wurden gegen unabhängige Benchmarks und Gegenstimmen geprüft."
     },
     {
       "title": "Geheimhaltung",
@@ -1168,14 +1175,14 @@
       "id": "T14",
       "region": "DACH",
       "lang": "de",
-      "channel": "Jonas Keil",
-      "guest": null,
-      "title_short": "Aschenbrenner Letter 5 / 2027",
-      "title": "Die meisten verstehen nicht, was 2027 kommt...",
-      "date": "2026-12-23",
-      "focus": "AI / Wirtschaft",
-      "finding": "2027 bringt KI-Abteilungen (HPMA), 3×-Fortschritts-Basisszenario durch RSI, Beschleunigungslimits und die Entwickler-Welle im Büro.",
-      "url": "https://www.youtube.com/watch?v=SSDffLhfRJQ",
+      "channel": "Everlast AI",
+      "guest": "Leonard Schmedding",
+      "title_short": "15 riesige Prognosen für 2027",
+      "title": "KI steht vor der totalen Explosion (15 riesige Prognosen für 2027)",
+      "date": "2026-12-29",
+      "focus": "AI / Wirtschaft / Infrastruktur",
+      "finding": "15 Thesen für 2027: KI-Abteilungen und Autonomiesprung, verborgene Frontier-Modelle, ultraschnelle Inferenz & lokale 120B-Modelle, Custom Software statt SaaS, Cyber-Spitze (17.000 Lücken/Monat) und erste Rechenzentren im Orbit.",
+      "url": "https://www.youtube.com/watch?v=TiuKfaFcF7I",
       "cluster": "A"
     },
     {
@@ -1332,5 +1339,31 @@
       "url": "https://www.youtube.com/watch?v=yoFANyCwIbo",
       "cluster": "A"
     }
-  ]
+  ],
+  "addendum": {
+    "title": "Transkript-Addendum T14 (Everlast AI)",
+    "items": [
+      {
+        "title": "Verborgene Frontier-Lücke",
+        "text": "Anthropic betreibe intern drei unveröffentlichte Modelle; interne KI-Kosten hätten im April 2026 die Personalkosten überstiegen. Schmedding erwartet, dass die stärksten Modelle ab 2027 teils nicht mehr öffentlich erscheinen."
+      },
+      {
+        "title": "Ultraschnelle Inferenz & Kompression",
+        "text": "Taalas mit 17.000 tok/s, angekündigte photonische Inferenzchips mit > 10.000 tok/s, 120B-Nemotron auf 22 GB (~47 tok/s auf einem MacBook). Prognose: Ende 2027 erreicht ein lokales MacBook-Air-Modell das Niveau von Opus 5.5."
+      },
+      {
+        "title": "Custom Software & Nullpersonenunternehmen",
+        "text": "Unternehmen ersetzen SaaS-Lizenzen durch KI-generierte Eigenlösungen; erste vollautonome Firmen mit > 1 Mio. € Jahresumsatz werden für 2027 erwartet."
+      },
+      {
+        "title": "Arbeitsmarkt & Cyber-Spitze",
+        "text": "~35 % rein digital erbringbare Stellen in Deutschland, Wirkung zunächst über Einstellungsstopps; ~17.000 neue Sicherheitslücken pro Monat (~4× gegenüber Anfang 2025) – stützt die „Patchpocalypse“ aus T13."
+      },
+      {
+        "title": "Rechenzentren im Orbit",
+        "text": "Google Suncatcher, Starcloud (zwei 8-kW-Satelliten) und SpaceX (erste eigene Rechenzentrums-Satelliten in Q4 2027)."
+      }
+    ],
+    "critique": "Schmedding vertritt als KI-Unternehmer das Beschleunigungs-Lager („AGI offiziell 2027“, „Robotik-ChatGPT-Moment 2027“). Die wichtigste Korrektur kommt aus demselben Kanal: Markus Wulfmeier (DE-6M-09) sieht physische Robotik durch den Sprung von 90 % auf 99,9 % Zuverlässigkeit gebremst und verortet sichere Haushaltshumanoide langfristig."
+  }
 }

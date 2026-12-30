@@ -350,7 +350,7 @@
     const vv = R.videos.filter((v) => v.verified).length;
     $("#videoVerify").innerHTML = `<h3>Quellen-Verifikation</h3>
       <div class="statusbar"><div style="flex:${vv};background:var(--good)">${vv}/25</div></div>
-      <p class="ink2 small">Alle 25 Videos existieren; Titel, Kanal und Datum stimmen mit dem Bericht überein. Kleine Abweichungen: verkürzte Titel (T07, T09, T12), T12 ist eine Zusammenstellung dreier TV-Beiträge, T08 enthält ein gesponsertes Segment, T21 ist eine bezahlte Kooperation mit HP. T22 – eine Kernquelle der Robotik-Prognosen – hat nur rund 110 Aufrufe.</p>`;
+      <p class="ink2 small">Alle 25 Videos existieren; Titel, Kanal und Datum stimmen mit dem Bericht überein. Kleine Abweichungen: verkürzte Titel (T07, T09, T12), T12 ist eine Zusammenstellung dreier TV-Beiträge, T08 enthält ein gesponsertes Segment, T21 ist eine bezahlte Kooperation mit HP. T22 – eine Kernquelle der Robotik-Prognosen – hat nur rund 110 Aufrufe. Das nachträglich ersetzte T14 (Everlast AI) ist ebenfalls verifiziert.</p>`;
 
     let fs = "Alle", fg = "Alle";
     const groups = ["Alle", "KI & Sicherheit", "Hardware, Kapital & Robotik"];
@@ -399,6 +399,11 @@
         <td>${esc(v.region)}</td><td class="small">${esc(v.focus)}</td><td class="small ink2">${esc(v.finding)}</td>
         <td class="num">${fmt2.format(v.score)}</td><td class="num">${compact(v.views)}</td><td class="num">${Math.round(v.minutes)} min</td></tr>`).join("")}</tbody>`;
     };
+    const A = R.addendum, U = P1.replacements || [];
+    if (A) $("#updateCard").innerHTML = `<div class="kicker">Aktualisierung</div><h3>Everlast AI ergänzt: 2 von 130 Videos und 1 von 25 ersetzt</h3>
+      <div class="table-wrap" style="margin:10px 0 14px"><table class="data"><thead><tr><th>Slot</th><th>Ersetzt</th><th>Neu</th><th class="num">Score</th></tr></thead><tbody>${U.map((u) => `<tr><td><b>${esc(u.slot)}</b></td><td class="small ink2"><a href="${esc(u.old_url)}" target="_blank" rel="noopener">${esc(u.old)}</a></td><td class="small">${esc(u.new)}<div class="t-sub">${esc(u.why)}</div></td><td class="num">${fmt2.format(u.old_score)} → <b>${fmt2.format(u.new_score)}</b></td></tr>`).join("")}</tbody></table></div>
+      <h3>${esc(A.title)}</h3><div class="grid g3">${A.items.map((i) => `<div><b>${esc(i.title)}</b><p class="ink2 small">${esc(i.text)}</p></div>`).join("")}</div>
+      <p class="verdict"><b>Quellenkritik:</b> ${esc(A.critique)}</p>`;
     $("#srcFilter").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; reg = b.dataset.v; $("#srcFilter").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); });
     draw();
     // Make chip links reveal filtered-out rows.
@@ -522,6 +527,7 @@
         <li><b>Phase 1:</b> ${P1.meta.channels} kuratierte Fachkanäle in ${P1.meta.regions} Sprachräumen; ${P1.meta.videos} live verifizierte Videos (${esc(P1.meta.split)}).</li>
         <li><b>Bewertung:</b> Gesamtscore = ${P1.weights.map((w) => `${fmt2.format(w.w)} · ${w.label}`).join(" + ")}.</li>
         <li><b>Phase 2:</b> 25 Videos ausgewählt (9× KI, 6× Robotik, 6× Computing/Quanten, 4× Geopolitik/Wirtschaft/Sicherheit); alle 25 Transkripte vollständig ausgelesen.</li>
+        <li><b>Aktualisierung:</b> ${esc(P1.meta.update || "")} <a href="#updateCard">Details</a></li>
         <li><b>Diese Website:</b> zusätzlich 26 Kernaussagen per Web-Recherche geprüft, 25 Video-Quellen per YouTube-Metadaten verifiziert und 9 Kontext-Zeitreihen ergänzt.</li>
       </ul>
       <h3 style="margin-top:18px">Phase-1-Executive-Summary</h3>
